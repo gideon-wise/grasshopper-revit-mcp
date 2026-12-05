@@ -580,7 +580,7 @@
   "rooms": 10,
   "cameras": 9
  },
- "plan": "C:\\Users\\gideo\\Downloads\\WiseStack_GitHub\\grasshopper-revit-mcp\\examples/villa_savoye/villa_savoye.plan.json",
+ "plan": "<repo>\\examples/villa_savoye/villa_savoye.plan.json",
  "removed": 96,
  "appearance": [
   "WISE white render",
