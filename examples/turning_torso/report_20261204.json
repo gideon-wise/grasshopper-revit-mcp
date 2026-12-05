@@ -1,0 +1,656 @@
+{
+  "family_file": "<repo>\\families\\turning_torso.family.json",
+  "started": "20261204_000559",
+  "steps": [
+    {
+      "ok": true,
+      "gate": "blocked",
+      "open": [
+        "parameters.bulge: assumed 0.5, needs approval",
+        "parameters.gap_recess: assumed 1.5, needs approval",
+        "parameters.spine_offset: assumed 3.0, needs approval",
+        "parameters.member_radius: assumed 0.35, needs approval"
+      ],
+      "errors": [],
+      "step": "rules",
+      "t": 0.0
+    },
+    {
+      "ok": true,
+      "objects": 27,
+      "wires": 26,
+      "undo": true,
+      "errors": null,
+      "solve": {
+        "seconds": 0.319,
+        "messages": {
+          "errors": [],
+          "warnings": []
+        }
+      },
+      "step": "apply",
+      "t": 0.51
+    },
+    {
+      "ok": true,
+      "measured": {
+        "floor_count": 45,
+        "plates_closed_planar": 45,
+        "top_level_z": 178.61,
+        "top_rotation_deg": -88.30188679245333,
+        "base_area": 432.0111062170496,
+        "top_area": 432.011106217049,
+        "top_scale": 0.9999999999999993,
+        "widest_diameter": 33.09246744746632,
+        "widest_level": 21,
+        "area_match_oracle": 0.9999999999529292,
+        "gh_errors": 0,
+        "gh_warnings": 0,
+        "plates_tree": {
+          "paths": 1,
+          "items": 45
+        },
+        "spine_members": 90,
+        "gap_levels": 9,
+        "levels": 54
+      },
+      "oracle": {
+        "levels": 54,
+        "floor_count": 45,
+        "plates_closed_planar": 45,
+        "gap_levels": 9,
+        "top_level_z": 178.61,
+        "top_rotation_deg": -88.30188679245283,
+        "total_twist_deg": -90.0,
+        "base_area": 432.01110621706533,
+        "total_plate_area": 19440.49977976794,
+        "height_to_crown": 190.01000000000002,
+        "spine_members": 90
+      },
+      "asserts": [
+        {
+          "metric": "levels",
+          "got": 54,
+          "expected": 54,
+          "status": "PASS",
+          "note": "hsb: 54 floors counting the intermediate ones"
+        },
+        {
+          "metric": "floor_count",
+          "got": 45,
+          "expected": 45,
+          "status": "PASS",
+          "note": "9 cubes x 5 housing floors"
+        },
+        {
+          "metric": "plates_closed_planar",
+          "got": 45,
+          "expected": 45,
+          "status": "PASS"
+        },
+        {
+          "metric": "top_level_z",
+          "got": 178.61,
+          "expected": 178.8,
+          "rel_tol": 0.005,
+          "status": "PASS",
+          "note": "ctbuh top occupied floor"
+        },
+        {
+          "metric": "top_rotation_deg",
+          "got": -88.30188679245333,
+          "expected": -88.3,
+          "rel_tol": 0.01,
+          "status": "PASS",
+          "note": "measured across housing floors 1 to 53: 90 x 52 / 53 degrees"
+        },
+        {
+          "metric": "base_area",
+          "got": 432.0111062170496,
+          "expected": [
+            400,
+            560
+          ],
+          "status": "PASS",
+          "note": "about 400 m2 per floor (ncc, hsb), gross plate a little larger"
+        },
+        {
+          "metric": "gh_errors",
+          "got": 0,
+          "expected": 0,
+          "status": "PASS"
+        },
+        {
+          "metric": "area_match_oracle",
+          "got": 0.9999999999529292,
+          "expected": [
+            0.999,
+            1.001
+          ],
+          "status": "PASS"
+        },
+        {
+          "metric": "spine_members",
+          "got": 90,
+          "expected": 90,
+          "status": "PASS",
+          "note": "53 spine segments + 1 to the crown + 9 cubes x 4 braces"
+        }
+      ],
+      "messages": {
+        "errors": [],
+        "warnings": []
+      },
+      "step": "checks",
+      "t": 0.9
+    },
+    {
+      "ok": true,
+      "results": [
+        {
+          "knob": "cubes",
+          "value": 8,
+          "floor_count": 40,
+          "errors": 0,
+          "expected_floors": 40,
+          "area_match_oracle": 0.9999999999529312
+        },
+        {
+          "knob": "cubes",
+          "value": 10,
+          "floor_count": 50,
+          "errors": 0,
+          "expected_floors": 50,
+          "area_match_oracle": 0.9999999999529294
+        },
+        {
+          "knob": "twist_total",
+          "value": -120.0,
+          "floor_count": 45,
+          "errors": 0,
+          "expected_floors": 45,
+          "area_match_oracle": 0.9999999999529308
+        },
+        {
+          "knob": "twist_total",
+          "value": -70.0,
+          "floor_count": 45,
+          "errors": 0,
+          "expected_floors": 45,
+          "area_match_oracle": 0.9999999999529311
+        },
+        {
+          "knob": "side",
+          "value": 18.0,
+          "floor_count": 45,
+          "errors": 0,
+          "expected_floors": 45,
+          "area_match_oracle": 0.9999999999529292
+        },
+        {
+          "knob": "side",
+          "value": 20.5,
+          "floor_count": 45,
+          "errors": 0,
+          "expected_floors": 45,
+          "area_match_oracle": 0.9999999999800255
+        },
+        {
+          "knob": "apex",
+          "value": 8.0,
+          "floor_count": 45,
+          "errors": 0,
+          "expected_floors": 45,
+          "area_match_oracle": 0.9999999999507473
+        },
+        {
+          "knob": "apex",
+          "value": 12.0,
+          "floor_count": 45,
+          "errors": 0,
+          "expected_floors": 45,
+          "area_match_oracle": 0.9999999999550874
+        },
+        {
+          "knob": "bulge",
+          "value": 0.3,
+          "floor_count": 45,
+          "errors": 0,
+          "expected_floors": 45,
+          "area_match_oracle": 0.9999999999985703
+        },
+        {
+          "knob": "bulge",
+          "value": 1.0,
+          "floor_count": 45,
+          "errors": 0,
+          "expected_floors": 45,
+          "area_match_oracle": 1.0000000000186888
+        },
+        {
+          "knob": "gap_recess",
+          "value": 0.5,
+          "floor_count": 45,
+          "errors": 0,
+          "expected_floors": 45,
+          "area_match_oracle": 0.9999999999529292
+        },
+        {
+          "knob": "gap_recess",
+          "value": 2.5,
+          "floor_count": 45,
+          "errors": 0,
+          "expected_floors": 45,
+          "area_match_oracle": 0.9999999999529292
+        },
+        {
+          "knob": "spine_offset",
+          "value": 2.0,
+          "floor_count": 45,
+          "errors": 0,
+          "expected_floors": 45,
+          "area_match_oracle": 0.9999999999529292
+        },
+        {
+          "knob": "spine_offset",
+          "value": 5.0,
+          "floor_count": 45,
+          "errors": 0,
+          "expected_floors": 45,
+          "area_match_oracle": 0.9999999999529292
+        }
+      ],
+      "step": "sweep",
+      "t": 9.22
+    },
+    {
+      "ok": true,
+      "bakes": [
+        {
+          "baked": 45,
+          "replaced": 45,
+          "layer": "WISE::GH_torso::plates"
+        },
+        {
+          "baked": 45,
+          "replaced": 45,
+          "layer": "WISE::GH_torso::slabs"
+        },
+        {
+          "baked": 9,
+          "replaced": 9,
+          "layer": "WISE::GH_torso::gap_slabs"
+        },
+        {
+          "baked": 9,
+          "replaced": 9,
+          "layer": "WISE::GH_torso::skin"
+        },
+        {
+          "baked": 1,
+          "replaced": 1,
+          "layer": "WISE::GH_torso::core"
+        },
+        {
+          "baked": 90,
+          "replaced": 90,
+          "layer": "WISE::GH_torso::diagrid"
+        }
+      ],
+      "step": "bake",
+      "t": 9.61
+    },
+    {
+      "cleared_previous": 445,
+      "ok": true,
+      "seed": 7,
+      "sampled": 12,
+      "in_family": 12,
+      "front": [
+        "v03",
+        "v10",
+        "v01",
+        "v07"
+      ],
+      "picks": [
+        {
+          "id": "v03",
+          "overrides": {
+            "cubes": 8,
+            "twist_total": -80,
+            "side": 20.0,
+            "apex": 8.5,
+            "bulge": 0.3,
+            "gap_recess": 0.75,
+            "spine_offset": 4.5
+          },
+          "novelty": 0.434,
+          "similarity": 0.921,
+          "floor_count": 40,
+          "expected_floors": 40,
+          "errors": 0,
+          "area_match_oracle": 0.9999999999992695,
+          "top_rotation_deg": -78.29787234042567,
+          "baked": [
+            8,
+            40,
+            8,
+            1,
+            80
+          ],
+          "offset": [
+            150.0,
+            -550.0,
+            0.0
+          ]
+        },
+        {
+          "id": "v10",
+          "overrides": {
+            "cubes": 10,
+            "twist_total": -75,
+            "side": 19.5,
+            "apex": 11.5,
+            "bulge": 0.5,
+            "gap_recess": 0.5,
+            "spine_offset": 2.5
+          },
+          "novelty": 0.349,
+          "similarity": 0.925,
+          "floor_count": 50,
+          "expected_floors": 50,
+          "errors": 0,
+          "area_match_oracle": 0.999999999973085,
+          "top_rotation_deg": -73.7288135593248,
+          "baked": [
+            10,
+            50,
+            10,
+            1,
+            100
+          ],
+          "offset": [
+            300.0,
+            -550.0,
+            0.0
+          ]
+        },
+        {
+          "id": "v01",
+          "overrides": {
+            "cubes": 9,
+            "twist_total": -75,
+            "side": 20.0,
+            "apex": 10.0,
+            "bulge": 0.9,
+            "gap_recess": 1.25,
+            "spine_offset": 4.0
+          },
+          "novelty": 0.304,
+          "similarity": 0.943,
+          "floor_count": 45,
+          "expected_floors": 45,
+          "errors": 0,
+          "area_match_oracle": 0.999999998766972,
+          "top_rotation_deg": -73.58490565525818,
+          "baked": [
+            9,
+            45,
+            9,
+            1,
+            90
+          ],
+          "offset": [
+            450.0,
+            -550.0,
+            0.0
+          ]
+        }
+      ],
+      "all_scores": [
+        {
+          "id": "v01",
+          "overrides": {
+            "cubes": 9,
+            "twist_total": -75,
+            "side": 20.0,
+            "apex": 10.0,
+            "bulge": 0.9,
+            "gap_recess": 1.25,
+            "spine_offset": 4.0
+          },
+          "novelty": 0.304,
+          "similarity": 0.943,
+          "in_family": true,
+          "on_front": true,
+          "why": []
+        },
+        {
+          "id": "v02",
+          "overrides": {
+            "cubes": 9,
+            "twist_total": -110,
+            "side": 19.0,
+            "apex": 11.0,
+            "bulge": 0.4,
+            "gap_recess": 0.75,
+            "spine_offset": 2.5
+          },
+          "novelty": 0.248,
+          "similarity": 0.929,
+          "in_family": true,
+          "on_front": false,
+          "why": []
+        },
+        {
+          "id": "v03",
+          "overrides": {
+            "cubes": 8,
+            "twist_total": -80,
+            "side": 20.0,
+            "apex": 8.5,
+            "bulge": 0.3,
+            "gap_recess": 0.75,
+            "spine_offset": 4.5
+          },
+          "novelty": 0.434,
+          "similarity": 0.921,
+          "in_family": true,
+          "on_front": true,
+          "why": []
+        },
+        {
+          "id": "v04",
+          "overrides": {
+            "cubes": 10,
+            "twist_total": -95,
+            "side": 18.0,
+            "apex": 12.0,
+            "bulge": 0.9,
+            "gap_recess": 2.5,
+            "spine_offset": 2.0
+          },
+          "novelty": 0.358,
+          "similarity": 0.905,
+          "in_family": true,
+          "on_front": false,
+          "why": []
+        },
+        {
+          "id": "v05",
+          "overrides": {
+            "cubes": 9,
+            "twist_total": -100,
+            "side": 19.5,
+            "apex": 9.0,
+            "bulge": 0.4,
+            "gap_recess": 1.5,
+            "spine_offset": 3.0
+          },
+          "novelty": 0.17,
+          "similarity": 0.927,
+          "in_family": true,
+          "on_front": false,
+          "why": []
+        },
+        {
+          "id": "v06",
+          "overrides": {
+            "cubes": 10,
+            "twist_total": -95,
+            "side": 19.0,
+            "apex": 9.0,
+            "bulge": 0.5,
+            "gap_recess": 2.0,
+            "spine_offset": 5.0
+          },
+          "novelty": 0.31,
+          "similarity": 0.915,
+          "in_family": true,
+          "on_front": false,
+          "why": []
+        },
+        {
+          "id": "v07",
+          "overrides": {
+            "cubes": 9,
+            "twist_total": -90,
+            "side": 20.5,
+            "apex": 10.0,
+            "bulge": 0.8,
+            "gap_recess": 1.25,
+            "spine_offset": 4.0
+          },
+          "novelty": 0.27,
+          "similarity": 0.962,
+          "in_family": true,
+          "on_front": true,
+          "why": []
+        },
+        {
+          "id": "v08",
+          "overrides": {
+            "cubes": 9,
+            "twist_total": -105,
+            "side": 19.0,
+            "apex": 11.5,
+            "bulge": 0.6,
+            "gap_recess": 1.5,
+            "spine_offset": 3.5
+          },
+          "novelty": 0.198,
+          "similarity": 0.942,
+          "in_family": true,
+          "on_front": false,
+          "why": []
+        },
+        {
+          "id": "v09",
+          "overrides": {
+            "cubes": 8,
+            "twist_total": -120,
+            "side": 18.5,
+            "apex": 10.5,
+            "bulge": 1.0,
+            "gap_recess": 1.75,
+            "spine_offset": 3.0
+          },
+          "novelty": 0.323,
+          "similarity": 0.891,
+          "in_family": true,
+          "on_front": false,
+          "why": []
+        },
+        {
+          "id": "v10",
+          "overrides": {
+            "cubes": 10,
+            "twist_total": -75,
+            "side": 19.5,
+            "apex": 11.5,
+            "bulge": 0.5,
+            "gap_recess": 0.5,
+            "spine_offset": 2.5
+          },
+          "novelty": 0.349,
+          "similarity": 0.925,
+          "in_family": true,
+          "on_front": true,
+          "why": []
+        },
+        {
+          "id": "v11",
+          "overrides": {
+            "cubes": 8,
+            "twist_total": -85,
+            "side": 20.0,
+            "apex": 9.5,
+            "bulge": 0.8,
+            "gap_recess": 2.25,
+            "spine_offset": 3.5
+          },
+          "novelty": 0.356,
+          "similarity": 0.913,
+          "in_family": true,
+          "on_front": false,
+          "why": []
+        },
+        {
+          "id": "v12",
+          "overrides": {
+            "cubes": 9,
+            "twist_total": -115,
+            "side": 18.5,
+            "apex": 8.5,
+            "bulge": 0.7,
+            "gap_recess": 2.0,
+            "spine_offset": 4.5
+          },
+          "novelty": 0.302,
+          "similarity": 0.916,
+          "in_family": true,
+          "on_front": false,
+          "why": []
+        }
+      ],
+      "step": "variants",
+      "t": 14.07
+    },
+    {
+      "ok": true,
+      "files": [
+        {
+          "saved": true,
+          "path": "<repo>\\examples\\turning_torso\\out\\turning_torso_family_20261204_000559.gh"
+        },
+        {
+          "saved": true,
+          "path": "<repo>\\examples\\turning_torso\\turning_torso_family.gh"
+        },
+        {
+          "saved": true,
+          "path": "<repo>\\examples\\turning_torso\\out\\turning_torso_family_20261204_000559.ghx"
+        },
+        {
+          "saved": true,
+          "path": "<repo>\\examples\\turning_torso\\turning_torso_family.ghx"
+        },
+        {
+          "path": "<repo>\\examples\\turning_torso\\out\\turning_torso_and_variants_20261204_000559.png",
+          "view": "Perspective"
+        },
+        {
+          "path": "<repo>\\examples\\turning_torso\\out\\turning_torso_canvas_20261204_000559.png",
+          "size": [
+            1410,
+            862
+          ]
+        }
+      ],
+      "step": "files",
+      "t": 14.49
+    }
+  ],
+  "seconds": 14.49,
+  "verdict": "PASS"
+}
