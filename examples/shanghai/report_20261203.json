@@ -1,0 +1,540 @@
+{
+  "started": "20261203_233010",
+  "steps": [
+    {
+      "ok": true,
+      "gate": "blocked",
+      "open": [
+        "parameters.taper_k: assumed 1.0, needs approval",
+        "parameters.apothem: assumed 32.0, needs approval",
+        "parameters.bulge: assumed 110.0, needs approval",
+        "parameters.corner: assumed 8.0, needs approval",
+        "parameters.slab_thickness: assumed 0.3, needs approval"
+      ],
+      "errors": [],
+      "step": "rules",
+      "t": 0.0
+    },
+    {
+      "ok": true,
+      "objects": 16,
+      "wires": 15,
+      "undo": true,
+      "errors": null,
+      "solve": {
+        "seconds": 0.876,
+        "messages": {
+          "errors": [],
+          "warnings": []
+        }
+      },
+      "step": "apply",
+      "t": 1.04
+    },
+    {
+      "ok": true,
+      "measured": {
+        "floor_count": 128,
+        "plates_closed_planar": 128,
+        "top_level_z": 583.438,
+        "top_rotation_deg": 119.99999999999993,
+        "base_area": 4292.9704682467545,
+        "top_area": 869.3265198199665,
+        "top_scale": 0.4499999999999997,
+        "gh_errors": 0,
+        "gh_warnings": 0,
+        "area_match_oracle": 0.9999999987010568,
+        "plates_tree": {
+          "paths": 1,
+          "items": 128
+        }
+      },
+      "oracle": {
+        "floor_count": 128,
+        "top_level_z": 583.438,
+        "top_rotation_deg": 120.0,
+        "base_area": 4292.970468637767,
+        "top_area": 869.3265198991475,
+        "total_plate_area": 339427.35788777226,
+        "top_scale": 0.44999999999999996
+      },
+      "asserts": [
+        {
+          "metric": "floor_count",
+          "got": 128,
+          "expected": 128,
+          "status": "PASS"
+        },
+        {
+          "metric": "top_level_z",
+          "got": 583.438,
+          "expected": 583.4,
+          "rel_tol": 0.01,
+          "status": "PASS",
+          "note": "highest occupied floor, ctbuh"
+        },
+        {
+          "metric": "top_rotation_deg",
+          "got": 119.99999999999993,
+          "expected": 120,
+          "rel_tol": 0.01,
+          "status": "PASS"
+        },
+        {
+          "metric": "top_scale",
+          "got": 0.4499999999999997,
+          "expected": 0.45,
+          "rel_tol": 0.02,
+          "status": "PASS"
+        },
+        {
+          "metric": "gh_errors",
+          "got": 0,
+          "expected": 0,
+          "status": "PASS"
+        },
+        {
+          "metric": "plates_closed_planar",
+          "got": 128,
+          "expected": 128,
+          "status": "PASS"
+        },
+        {
+          "metric": "area_match_oracle",
+          "got": 0.9999999987010568,
+          "expected": [
+            0.999,
+            1.001
+          ],
+          "status": "PASS",
+          "note": "Grasshopper plate areas / pure-Python areas, worst case"
+        }
+      ],
+      "messages": {
+        "errors": [],
+        "warnings": []
+      },
+      "step": "checks",
+      "t": 2.32
+    },
+    {
+      "ok": true,
+      "results": [
+        {
+          "knob": "twist_deg",
+          "value": 90,
+          "floor_count": 128,
+          "errors": 0,
+          "area_match_oracle": 0.999999998701057
+        },
+        {
+          "knob": "twist_deg",
+          "value": 180,
+          "floor_count": 128,
+          "errors": 0,
+          "area_match_oracle": 0.9999999987010577
+        },
+        {
+          "knob": "top_scale",
+          "value": 0.35,
+          "floor_count": 128,
+          "errors": 0,
+          "area_match_oracle": 0.9999999987010567
+        },
+        {
+          "knob": "top_scale",
+          "value": 0.6,
+          "floor_count": 128,
+          "errors": 0,
+          "area_match_oracle": 0.9999999987010574
+        },
+        {
+          "knob": "taper_k",
+          "value": 0.0,
+          "floor_count": 128,
+          "errors": 0,
+          "area_match_oracle": 0.9999999987010578
+        },
+        {
+          "knob": "taper_k",
+          "value": 2.0,
+          "floor_count": 128,
+          "errors": 0,
+          "area_match_oracle": 0.9999999987010577
+        },
+        {
+          "knob": "apothem",
+          "value": 29.0,
+          "floor_count": 128,
+          "errors": 0,
+          "area_match_oracle": 0.9999999968756756
+        },
+        {
+          "knob": "apothem",
+          "value": 35.0,
+          "floor_count": 128,
+          "errors": 0,
+          "area_match_oracle": 1.0000000029234573
+        },
+        {
+          "knob": "bulge",
+          "value": 80.0,
+          "floor_count": 128,
+          "errors": 0,
+          "area_match_oracle": 1.0000000067558608
+        },
+        {
+          "knob": "bulge",
+          "value": 160.0,
+          "floor_count": 128,
+          "errors": 0,
+          "area_match_oracle": 0.9999999978790156
+        },
+        {
+          "knob": "corner",
+          "value": 6.0,
+          "floor_count": 128,
+          "errors": 0,
+          "area_match_oracle": 1.0000000021927269
+        },
+        {
+          "knob": "corner",
+          "value": 12.0,
+          "floor_count": 128,
+          "errors": 0,
+          "area_match_oracle": 0.9999999959261473
+        }
+      ],
+      "step": "sweep",
+      "t": 31.03
+    },
+    {
+      "ok": true,
+      "bakes": [
+        {
+          "baked": 128,
+          "replaced": 0,
+          "layer": "WISE::GH_tower::plates"
+        },
+        {
+          "baked": 128,
+          "replaced": 0,
+          "layer": "WISE::GH_tower::slabs"
+        },
+        {
+          "baked": 1,
+          "replaced": 0,
+          "layer": "WISE::GH_tower::skin"
+        }
+      ],
+      "step": "bake",
+      "t": 32.1
+    },
+    {
+      "ok": true,
+      "seed": 7,
+      "sampled": 12,
+      "in_family": 12,
+      "front": [
+        "v04",
+        "v09",
+        "v12",
+        "v11",
+        "v03",
+        "v02",
+        "v07",
+        "v05",
+        "v08"
+      ],
+      "picks": [
+        {
+          "id": "v04",
+          "overrides": {
+            "twist_deg": 165,
+            "top_scale": 0.49,
+            "taper_k": 0.1,
+            "apothem": 35.0,
+            "bulge": 145,
+            "corner": 12.0
+          },
+          "novelty": 0.452,
+          "similarity": 0.899,
+          "floor_count": 128,
+          "errors": 0,
+          "area_match_oracle": 0.9999999979435731,
+          "baked": [
+            1,
+            128
+          ],
+          "offset_x": 150.0
+        },
+        {
+          "id": "v09",
+          "overrides": {
+            "twist_deg": 100,
+            "top_scale": 0.35,
+            "taper_k": 0.4,
+            "apothem": 32.5,
+            "bulge": 160,
+            "corner": 10.0
+          },
+          "novelty": 0.327,
+          "similarity": 0.903,
+          "floor_count": 128,
+          "errors": 0,
+          "area_match_oracle": 0.9999999976726616,
+          "baked": [
+            1,
+            128
+          ],
+          "offset_x": 300.0
+        },
+        {
+          "id": "v12",
+          "overrides": {
+            "twist_deg": 135,
+            "top_scale": 0.38,
+            "taper_k": 0.2,
+            "apothem": 29.5,
+            "bulge": 125,
+            "corner": 10.5
+          },
+          "novelty": 0.311,
+          "similarity": 0.913,
+          "floor_count": 128,
+          "errors": 0,
+          "area_match_oracle": 0.9999999978516999,
+          "baked": [
+            1,
+            128
+          ],
+          "offset_x": 450.0
+        }
+      ],
+      "all_scores": [
+        {
+          "id": "v01",
+          "overrides": {
+            "twist_deg": 145,
+            "top_scale": 0.57,
+            "taper_k": 1.6,
+            "apothem": 32.5,
+            "bulge": 150,
+            "corner": 8.0
+          },
+          "novelty": 0.274,
+          "similarity": 0.911,
+          "in_family": true,
+          "on_front": false,
+          "why": []
+        },
+        {
+          "id": "v02",
+          "overrides": {
+            "twist_deg": 150,
+            "top_scale": 0.4,
+            "taper_k": 0.8,
+            "apothem": 33.5,
+            "bulge": 95,
+            "corner": 7.0
+          },
+          "novelty": 0.206,
+          "similarity": 0.926,
+          "in_family": true,
+          "on_front": true,
+          "why": []
+        },
+        {
+          "id": "v03",
+          "overrides": {
+            "twist_deg": 110,
+            "top_scale": 0.54,
+            "taper_k": 1.7,
+            "apothem": 30.0,
+            "bulge": 80,
+            "corner": 7.0
+          },
+          "novelty": 0.283,
+          "similarity": 0.917,
+          "in_family": true,
+          "on_front": true,
+          "why": []
+        },
+        {
+          "id": "v04",
+          "overrides": {
+            "twist_deg": 165,
+            "top_scale": 0.49,
+            "taper_k": 0.1,
+            "apothem": 35.0,
+            "bulge": 145,
+            "corner": 12.0
+          },
+          "novelty": 0.452,
+          "similarity": 0.899,
+          "in_family": true,
+          "on_front": true,
+          "why": []
+        },
+        {
+          "id": "v05",
+          "overrides": {
+            "twist_deg": 125,
+            "top_scale": 0.44,
+            "taper_k": 1.3,
+            "apothem": 30.5,
+            "bulge": 85,
+            "corner": 8.5
+          },
+          "novelty": 0.149,
+          "similarity": 0.976,
+          "in_family": true,
+          "on_front": true,
+          "why": []
+        },
+        {
+          "id": "v06",
+          "overrides": {
+            "twist_deg": 175,
+            "top_scale": 0.47,
+            "taper_k": 0.6,
+            "apothem": 30.5,
+            "bulge": 105,
+            "corner": 10.5
+          },
+          "novelty": 0.27,
+          "similarity": 0.89,
+          "in_family": true,
+          "on_front": false,
+          "why": []
+        },
+        {
+          "id": "v07",
+          "overrides": {
+            "twist_deg": 130,
+            "top_scale": 0.51,
+            "taper_k": 2.0,
+            "apothem": 32.0,
+            "bulge": 130,
+            "corner": 8.0
+          },
+          "novelty": 0.184,
+          "similarity": 0.929,
+          "in_family": true,
+          "on_front": true,
+          "why": []
+        },
+        {
+          "id": "v08",
+          "overrides": {
+            "twist_deg": 115,
+            "top_scale": 0.42,
+            "taper_k": 0.9,
+            "apothem": 34.0,
+            "bulge": 115,
+            "corner": 9.0
+          },
+          "novelty": 0.131,
+          "similarity": 0.978,
+          "in_family": true,
+          "on_front": true,
+          "why": []
+        },
+        {
+          "id": "v09",
+          "overrides": {
+            "twist_deg": 100,
+            "top_scale": 0.35,
+            "taper_k": 0.4,
+            "apothem": 32.5,
+            "bulge": 160,
+            "corner": 10.0
+          },
+          "novelty": 0.327,
+          "similarity": 0.903,
+          "in_family": true,
+          "on_front": true,
+          "why": []
+        },
+        {
+          "id": "v10",
+          "overrides": {
+            "twist_deg": 160,
+            "top_scale": 0.58,
+            "taper_k": 1.1,
+            "apothem": 34.0,
+            "bulge": 110,
+            "corner": 6.0
+          },
+          "novelty": 0.28,
+          "similarity": 0.895,
+          "in_family": true,
+          "on_front": false,
+          "why": []
+        },
+        {
+          "id": "v11",
+          "overrides": {
+            "twist_deg": 90,
+            "top_scale": 0.53,
+            "taper_k": 1.5,
+            "apothem": 31.5,
+            "bulge": 135,
+            "corner": 11.0
+          },
+          "novelty": 0.3,
+          "similarity": 0.915,
+          "in_family": true,
+          "on_front": true,
+          "why": []
+        },
+        {
+          "id": "v12",
+          "overrides": {
+            "twist_deg": 135,
+            "top_scale": 0.38,
+            "taper_k": 0.2,
+            "apothem": 29.5,
+            "bulge": 125,
+            "corner": 10.5
+          },
+          "novelty": 0.311,
+          "similarity": 0.913,
+          "in_family": true,
+          "on_front": true,
+          "why": []
+        }
+      ],
+      "step": "variants",
+      "t": 40.27
+    },
+    {
+      "ok": true,
+      "files": [
+        {
+          "saved": true,
+          "path": "<repo>\\examples\\shanghai\\out\\shanghai_tower_family_20261203_233010.gh"
+        },
+        {
+          "saved": true,
+          "path": "<repo>\\examples\\shanghai\\out\\shanghai_tower_family_20261203_233010.ghx"
+        },
+        {
+          "path": "<repo>\\examples\\shanghai\\out\\tower_and_variants_20261203_233010.png",
+          "view": "Perspective"
+        },
+        {
+          "path": "<repo>\\examples\\shanghai\\out\\canvas_20261203_233010.png",
+          "size": [
+            1410,
+            862
+          ]
+        }
+      ],
+      "step": "files",
+      "t": 42.62
+    }
+  ],
+  "seconds": 42.62,
+  "verdict": "PASS"
+}
