@@ -1,0 +1,654 @@
+{
+ "stage": "savoye",
+ "mode": "build",
+ "steps": [
+  {
+   "step": "remove previous",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "levels and plan views",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "materials",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "appearance colours",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "wall types",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "curtain types",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "wall W-g-west",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "wall W-g-east",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "wall W-g-back",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "wall W-g-hallback",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "wall W-g-garage",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "wall W-g-staff",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "wall W-box-0",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "wall W-box-1",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "wall W-box-2",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "wall W-box-3",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "wall W-1-terrace-w",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "wall W-1-salon-w",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "wall W-1-salon-s",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "wall W-1-corr",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "wall W-1-bed1",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "wall W-1-bed2",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "wall W-1-bath",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "wall W-1-bath2",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "wall W-1-kitchen",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "wall W-sol-curve",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "wall W-sol-front",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "wall W-sol-back",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "wall W-roof-par-0",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "wall W-roof-par-3",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "wall W-roof-par-4",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "wall W-roof-par-5",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "opening 0 garage door",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "opening 1 strip opening",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "opening 2 strip opening",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "opening 3 framed opening",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "glazing G-curve",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "glazing G-strip-front-west",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "glazing G-strip-east-salon",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "glazing G-strip-back",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "glazing G-strip-west",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "glazing G-salon-terrace",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "floor F-ground",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "floor F-R1",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "floor F-R2",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "floor F-R3",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "floor F-R4",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "floor F-landing0",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "floor F-landing1",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "floor F-first",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "floor F-roof",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "floor F-site-lawn",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "floor F-site-drive",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "column P00",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "column P01",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "column P02",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "column P03",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "column P04",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "column P10",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "column P11",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "column P12",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "column P13",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "column P14",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "column P20",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "column P21",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "column P22",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "column P23",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "column P24",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "column P30",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "column P31",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "column P32",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "column P33",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "column P34",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "column P40",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "column P41",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "column P42",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "column P43",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "column P44",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "parapet PA-R1-8.10",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "parapet PA-R1-9.50",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "parapet PA-R2-10.90",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "parapet PA-R3-8.10",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "parapet PA-R3-9.50",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "parapet PA-R4-10.90",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "stair S-spiral-0",
+   "ok": true,
+   "risers": 19,
+   "turn_deg": 271.4
+  },
+  {
+   "step": "stair S-spiral-1",
+   "ok": true,
+   "risers": 17,
+   "turn_deg": 241.2
+  },
+  {
+   "step": "door 0",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "door 1",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "door 2",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "door 3",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "door 4",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "door 5",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "door 6",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "room Entrance hall",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "room Garage",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "room Chauffeur",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "room Staff and laundry",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "room Salon",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "room Kitchen",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "room Son's bedroom",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "room Guest bedroom",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "room Master bathroom",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "room Master bedroom",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "camera WISE 01 arrival",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "camera WISE 02 under the pilotis",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "camera WISE 03 entrance hall",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "camera WISE 04 ramp",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "camera WISE 05 salon",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "camera WISE 06 hanging garden",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "camera WISE 07 ramp to the roof",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "camera WISE 08 solarium",
+   "ok": true,
+   "status": "3"
+  },
+  {
+   "step": "camera WISE 09 aerial",
+   "ok": true,
+   "status": "3"
+  }
+ ],
+ "failed": [],
+ "made": {
+  "plan views": 3,
+  "walls": 26,
+  "wall openings": 4,
+  "curtain walls": 6,
+  "floors": 7,
+  "ramps": 4,
+  "columns": 25,
+  "parapets": 6,
+  "stairs": 2,
+  "doors": 7,
+  "rooms": 10,
+  "cameras": 9
+ },
+ "plan": "C:\\Users\\gideo\\Downloads\\WiseStack_GitHub\\grasshopper-revit-mcp\\examples/villa_savoye/villa_savoye.plan.json",
+ "removed": 96,
+ "appearance": [
+  "WISE white render",
+  "WISE dark green render",
+  "WISE concrete slab",
+  "WISE tile floor",
+  "WISE lawn",
+  "WISE gravel"
+ ],
+ "appearance_colours": 6,
+ "door_family": "Doors_IntSgl : 810x2110mm",
+ "readback": {
+  "by_kind": {
+   "wall": 26,
+   "glazing": 6,
+   "floor": 3,
+   "ramp": 4,
+   "landing": 2,
+   "site": 2,
+   "column": 25,
+   "parapet": 6,
+   "stair": 2,
+   "door": 7,
+   "room": 10
+  },
+  "rooms": [
+   {
+    "name": "Entrance hall",
+    "area_m2": 163.28
+   },
+   {
+    "name": "Garage",
+    "area_m2": 39.07
+   },
+   {
+    "name": "Chauffeur",
+    "area_m2": 19.02
+   },
+   {
+    "name": "Staff and laundry",
+    "area_m2": 19.22
+   },
+   {
+    "name": "Salon",
+    "area_m2": 85.27
+   },
+   {
+    "name": "Kitchen",
+    "area_m2": 27.42
+   },
+   {
+    "name": "Son's bedroom",
+    "area_m2": 30.97
+   },
+   {
+    "name": "Guest bedroom",
+    "area_m2": 22.25
+   },
+   {
+    "name": "Master bathroom",
+    "area_m2": 7.71
+   },
+   {
+    "name": "Master bedroom",
+    "area_m2": 21.12
+   }
+  ]
+ },
+ "seconds": 6.5,
+ "verdict": "PASS"
+}

@@ -1,0 +1,2323 @@
+{
+ "schema": "wise.revit-plan",
+ "version": "1.0",
+ "name": "villa_savoye",
+ "title": "Villa Savoye, Poissy (study)",
+ "units": "m",
+ "stage": "savoye",
+ "levels": [
+  {
+   "name": "SAV 00 Ground",
+   "z": 0.0
+  },
+  {
+   "name": "SAV 01 First",
+   "z": 3.5
+  },
+  {
+   "name": "SAV 02 Roof",
+   "z": 6.5
+  }
+ ],
+ "wall_types": [
+  {
+   "name": "WISE render 300",
+   "thickness": 0.3,
+   "material": "WISE white render",
+   "function": "Exterior"
+  },
+  {
+   "name": "WISE render 200 green",
+   "thickness": 0.2,
+   "material": "WISE dark green render",
+   "function": "Exterior"
+  },
+  {
+   "name": "WISE partition 120",
+   "thickness": 0.12,
+   "material": "WISE white render",
+   "function": "Interior"
+  },
+  {
+   "name": "WISE screen 150",
+   "thickness": 0.15,
+   "material": "WISE white render",
+   "function": "Exterior"
+  },
+  {
+   "name": "WISE parapet 100",
+   "thickness": 0.1,
+   "material": "WISE white render",
+   "function": "Interior"
+  }
+ ],
+ "materials": [
+  {
+   "name": "WISE white render",
+   "rgb": [
+    242,
+    240,
+    234
+   ]
+  },
+  {
+   "name": "WISE dark green render",
+   "rgb": [
+    46,
+    70,
+    52
+   ]
+  },
+  {
+   "name": "WISE concrete slab",
+   "rgb": [
+    200,
+    198,
+    192
+   ]
+  },
+  {
+   "name": "WISE tile floor",
+   "rgb": [
+    226,
+    222,
+    214
+   ]
+  },
+  {
+   "name": "WISE lawn",
+   "rgb": [
+    96,
+    128,
+    72
+   ]
+  },
+  {
+   "name": "WISE gravel",
+   "rgb": [
+    198,
+    192,
+    178
+   ]
+  }
+ ],
+ "walls": [
+  {
+   "id": "W-g-west",
+   "level": "SAV 00 Ground",
+   "curve": [
+    "line",
+    [
+     2.4,
+     7.1000000000000005
+    ],
+    [
+     2.4,
+     19.0
+    ]
+   ],
+   "type": "WISE render 200 green",
+   "height": 3.2,
+   "base_offset": 0.0,
+   "kind": "wall"
+  },
+  {
+   "id": "W-g-east",
+   "level": "SAV 00 Ground",
+   "curve": [
+    "line",
+    [
+     16.6,
+     7.1000000000000005
+    ],
+    [
+     16.6,
+     19.0
+    ]
+   ],
+   "type": "WISE render 200 green",
+   "height": 3.2,
+   "base_offset": 0.0,
+   "kind": "wall"
+  },
+  {
+   "id": "W-g-back",
+   "level": "SAV 00 Ground",
+   "curve": [
+    "line",
+    [
+     2.4,
+     19.0
+    ],
+    [
+     16.6,
+     19.0
+    ]
+   ],
+   "type": "WISE render 200 green",
+   "height": 3.2,
+   "base_offset": 0.0,
+   "kind": "wall"
+  },
+  {
+   "id": "W-g-hallback",
+   "level": "SAV 00 Ground",
+   "curve": [
+    "line",
+    [
+     2.4,
+     13.2
+    ],
+    [
+     16.6,
+     13.2
+    ]
+   ],
+   "type": "WISE partition 120",
+   "height": 3.2,
+   "base_offset": 0.0,
+   "kind": "wall"
+  },
+  {
+   "id": "W-g-garage",
+   "level": "SAV 00 Ground",
+   "curve": [
+    "line",
+    [
+     9.5,
+     13.2
+    ],
+    [
+     9.5,
+     19.0
+    ]
+   ],
+   "type": "WISE partition 120",
+   "height": 3.2,
+   "base_offset": 0.0,
+   "kind": "wall"
+  },
+  {
+   "id": "W-g-staff",
+   "level": "SAV 00 Ground",
+   "curve": [
+    "line",
+    [
+     2.4,
+     16.1
+    ],
+    [
+     9.5,
+     16.1
+    ]
+   ],
+   "type": "WISE partition 120",
+   "height": 3.2,
+   "base_offset": 0.0,
+   "kind": "wall"
+  },
+  {
+   "id": "W-box-0",
+   "level": "SAV 01 First",
+   "curve": [
+    "line",
+    [
+     0.0,
+     -1.25
+    ],
+    [
+     19.0,
+     -1.25
+    ]
+   ],
+   "type": "WISE render 300",
+   "height": 3.7,
+   "base_offset": -0.3,
+   "kind": "facade"
+  },
+  {
+   "id": "W-box-1",
+   "level": "SAV 01 First",
+   "curve": [
+    "line",
+    [
+     19.0,
+     -1.25
+    ],
+    [
+     19.0,
+     20.25
+    ]
+   ],
+   "type": "WISE render 300",
+   "height": 3.7,
+   "base_offset": -0.3,
+   "kind": "facade"
+  },
+  {
+   "id": "W-box-2",
+   "level": "SAV 01 First",
+   "curve": [
+    "line",
+    [
+     19.0,
+     20.25
+    ],
+    [
+     0.0,
+     20.25
+    ]
+   ],
+   "type": "WISE render 300",
+   "height": 3.7,
+   "base_offset": -0.3,
+   "kind": "facade"
+  },
+  {
+   "id": "W-box-3",
+   "level": "SAV 01 First",
+   "curve": [
+    "line",
+    [
+     0.0,
+     20.25
+    ],
+    [
+     0.0,
+     -1.25
+    ]
+   ],
+   "type": "WISE render 300",
+   "height": 3.7,
+   "base_offset": -0.3,
+   "kind": "facade"
+  },
+  {
+   "id": "W-1-terrace-w",
+   "level": "SAV 01 First",
+   "curve": [
+    "line",
+    [
+     11.0,
+     -1.25
+    ],
+    [
+     11.0,
+     14.0
+    ]
+   ],
+   "type": "WISE partition 120",
+   "height": 3.0,
+   "base_offset": 0.0,
+   "kind": "wall"
+  },
+  {
+   "id": "W-1-salon-w",
+   "level": "SAV 01 First",
+   "curve": [
+    "line",
+    [
+     4.75,
+     14.0
+    ],
+    [
+     4.75,
+     20.25
+    ]
+   ],
+   "type": "WISE partition 120",
+   "height": 3.0,
+   "base_offset": 0.0,
+   "kind": "wall"
+  },
+  {
+   "id": "W-1-salon-s",
+   "level": "SAV 01 First",
+   "curve": [
+    "line",
+    [
+     4.75,
+     14.0
+    ],
+    [
+     11.0,
+     14.0
+    ]
+   ],
+   "type": "WISE partition 120",
+   "height": 3.0,
+   "base_offset": 0.0,
+   "kind": "wall"
+  },
+  {
+   "id": "W-1-corr",
+   "level": "SAV 01 First",
+   "curve": [
+    "line",
+    [
+     5.8,
+     -1.25
+    ],
+    [
+     5.8,
+     14.0
+    ]
+   ],
+   "type": "WISE partition 120",
+   "height": 3.0,
+   "base_offset": 0.0,
+   "kind": "wall"
+  },
+  {
+   "id": "W-1-bed1",
+   "level": "SAV 01 First",
+   "curve": [
+    "line",
+    [
+     0.0,
+     4.5
+    ],
+    [
+     5.8,
+     4.5
+    ]
+   ],
+   "type": "WISE partition 120",
+   "height": 3.0,
+   "base_offset": 0.0,
+   "kind": "wall"
+  },
+  {
+   "id": "W-1-bed2",
+   "level": "SAV 01 First",
+   "curve": [
+    "line",
+    [
+     0.0,
+     8.6
+    ],
+    [
+     5.8,
+     8.6
+    ]
+   ],
+   "type": "WISE partition 120",
+   "height": 3.0,
+   "base_offset": 0.0,
+   "kind": "wall"
+  },
+  {
+   "id": "W-1-bath",
+   "level": "SAV 01 First",
+   "curve": [
+    "line",
+    [
+     3.2,
+     8.6
+    ],
+    [
+     3.2,
+     11.3
+    ]
+   ],
+   "type": "WISE partition 120",
+   "height": 3.0,
+   "base_offset": 0.0,
+   "kind": "wall"
+  },
+  {
+   "id": "W-1-bath2",
+   "level": "SAV 01 First",
+   "curve": [
+    "line",
+    [
+     0.0,
+     11.3
+    ],
+    [
+     3.2,
+     11.3
+    ]
+   ],
+   "type": "WISE partition 120",
+   "height": 3.0,
+   "base_offset": 0.0,
+   "kind": "wall"
+  },
+  {
+   "id": "W-1-kitchen",
+   "level": "SAV 01 First",
+   "curve": [
+    "line",
+    [
+     0.0,
+     14.0
+    ],
+    [
+     4.75,
+     14.0
+    ]
+   ],
+   "type": "WISE partition 120",
+   "height": 3.0,
+   "base_offset": 0.0,
+   "kind": "wall"
+  },
+  {
+   "id": "W-sol-curve",
+   "level": "SAV 02 Roof",
+   "curve": [
+    "arc",
+    [
+     2.7,
+     9.1837
+    ],
+    [
+     0.4699,
+     4.4012
+    ],
+    [
+     4.2012,
+     0.6699
+    ]
+   ],
+   "type": "WISE screen 150",
+   "height": 3.0,
+   "base_offset": 0.0,
+   "kind": "solarium"
+  },
+  {
+   "id": "W-sol-front",
+   "level": "SAV 02 Roof",
+   "curve": [
+    "line",
+    [
+     4.2012,
+     0.6699
+    ],
+    [
+     10.7,
+     0.6699
+    ]
+   ],
+   "type": "WISE screen 150",
+   "height": 3.0,
+   "base_offset": 0.0,
+   "kind": "solarium"
+  },
+  {
+   "id": "W-sol-back",
+   "level": "SAV 02 Roof",
+   "curve": [
+    "line",
+    [
+     2.7,
+     9.1837
+    ],
+    [
+     2.7,
+     13.0
+    ]
+   ],
+   "type": "WISE screen 150",
+   "height": 2.2,
+   "base_offset": 0.0,
+   "kind": "solarium"
+  },
+  {
+   "id": "W-roof-par-0",
+   "level": "SAV 02 Roof",
+   "curve": [
+    "line",
+    [
+     -0.15,
+     -1.4
+    ],
+    [
+     11.0,
+     -1.4
+    ]
+   ],
+   "type": "WISE parapet 100",
+   "height": 0.40000000000000036,
+   "base_offset": 0.0,
+   "kind": "parapet"
+  },
+  {
+   "id": "W-roof-par-3",
+   "level": "SAV 02 Roof",
+   "curve": [
+    "line",
+    [
+     19.15,
+     14.0
+    ],
+    [
+     19.15,
+     20.4
+    ]
+   ],
+   "type": "WISE parapet 100",
+   "height": 0.40000000000000036,
+   "base_offset": 0.0,
+   "kind": "parapet"
+  },
+  {
+   "id": "W-roof-par-4",
+   "level": "SAV 02 Roof",
+   "curve": [
+    "line",
+    [
+     19.15,
+     20.4
+    ],
+    [
+     -0.15,
+     20.4
+    ]
+   ],
+   "type": "WISE parapet 100",
+   "height": 0.40000000000000036,
+   "base_offset": 0.0,
+   "kind": "parapet"
+  },
+  {
+   "id": "W-roof-par-5",
+   "level": "SAV 02 Roof",
+   "curve": [
+    "line",
+    [
+     -0.15,
+     20.4
+    ],
+    [
+     -0.15,
+     -1.4
+    ]
+   ],
+   "type": "WISE parapet 100",
+   "height": 0.40000000000000036,
+   "base_offset": 0.0,
+   "kind": "parapet"
+  }
+ ],
+ "glazing": [
+  {
+   "id": "G-curve",
+   "level": "SAV 00 Ground",
+   "curve": [
+    "arc",
+    [
+     2.4,
+     7.1
+    ],
+    [
+     9.5,
+     0.0
+    ],
+    [
+     16.6,
+     7.1
+    ]
+   ],
+   "base_offset": 0.0,
+   "height": 3.2,
+   "kind": "curtain"
+  },
+  {
+   "id": "G-strip-front-west",
+   "level": "SAV 01 First",
+   "curve": [
+    "line",
+    [
+     0.6,
+     -1.25
+    ],
+    [
+     10.4,
+     -1.25
+    ]
+   ],
+   "base_offset": 1.0,
+   "height": 1.1,
+   "kind": "curtain",
+   "host": "W-box-0"
+  },
+  {
+   "id": "G-strip-east-salon",
+   "level": "SAV 01 First",
+   "curve": [
+    "line",
+    [
+     19.0,
+     14.3
+    ],
+    [
+     19.0,
+     19.65
+    ]
+   ],
+   "base_offset": 1.0,
+   "height": 1.1,
+   "kind": "curtain",
+   "host": "W-box-1"
+  },
+  {
+   "id": "G-strip-back",
+   "level": "SAV 01 First",
+   "curve": [
+    "line",
+    [
+     18.4,
+     20.25
+    ],
+    [
+     0.6,
+     20.25
+    ]
+   ],
+   "base_offset": 1.0,
+   "height": 1.1,
+   "kind": "curtain",
+   "host": "W-box-2"
+  },
+  {
+   "id": "G-strip-west",
+   "level": "SAV 01 First",
+   "curve": [
+    "line",
+    [
+     0.0,
+     19.65
+    ],
+    [
+     0.0,
+     -0.65
+    ]
+   ],
+   "base_offset": 1.0,
+   "height": 1.1,
+   "kind": "curtain",
+   "host": "W-box-3"
+  },
+  {
+   "id": "G-salon-terrace",
+   "level": "SAV 01 First",
+   "curve": [
+    "line",
+    [
+     11.15,
+     14.0
+    ],
+    [
+     18.85,
+     14.0
+    ]
+   ],
+   "base_offset": 0.0,
+   "height": 3.05,
+   "kind": "curtain"
+  }
+ ],
+ "openings": [
+  {
+   "wall": "W-g-back",
+   "along": [
+    10.2,
+    15.9
+   ],
+   "base": 0.0,
+   "height": 2.5,
+   "kind": "garage door"
+  },
+  {
+   "wall": "W-box-0",
+   "segment": [
+    "line",
+    [
+     11.3,
+     -1.25
+    ],
+    [
+     18.4,
+     -1.25
+    ]
+   ],
+   "base": 1.0,
+   "height": 1.1,
+   "kind": "strip opening"
+  },
+  {
+   "wall": "W-box-1",
+   "segment": [
+    "line",
+    [
+     19.0,
+     -0.65
+    ],
+    [
+     19.0,
+     13.7
+    ]
+   ],
+   "base": 1.0,
+   "height": 1.1,
+   "kind": "strip opening"
+  },
+  {
+   "wall": "W-sol-front",
+   "along": [
+    1.2,
+    3.6
+   ],
+   "base": 0.9,
+   "height": 1.3,
+   "kind": "framed opening"
+  }
+ ],
+ "floors": [
+  {
+   "id": "F-ground",
+   "level": "SAV 00 Ground",
+   "type_thickness": 0.15,
+   "offset": 0.0,
+   "loops": [
+    [
+     [
+      "arc",
+      [
+       2.4,
+       7.1
+      ],
+      [
+       9.5,
+       0.0
+      ],
+      [
+       16.6,
+       7.1
+      ]
+     ],
+     [
+      "line",
+      [
+       16.6,
+       7.1
+      ],
+      [
+       16.6,
+       19.0
+      ]
+     ],
+     [
+      "line",
+      [
+       16.6,
+       19.0
+      ],
+      [
+       2.4,
+       19.0
+      ]
+     ],
+     [
+      "line",
+      [
+       2.4,
+       19.0
+      ],
+      [
+       2.4,
+       7.1
+      ]
+     ]
+    ]
+   ],
+   "material": "WISE tile floor"
+  },
+  {
+   "id": "F-R1",
+   "level": "SAV 00 Ground",
+   "type_thickness": 0.2,
+   "offset": 0.0,
+   "loops": [
+    [
+     [
+      "line",
+      [
+       8.1,
+       2.6
+      ],
+      [
+       9.5,
+       2.6
+      ]
+     ],
+     [
+      "line",
+      [
+       9.5,
+       2.6
+      ],
+      [
+       9.5,
+       11.6
+      ]
+     ],
+     [
+      "line",
+      [
+       9.5,
+       11.6
+      ],
+      [
+       8.1,
+       11.6
+      ]
+     ],
+     [
+      "line",
+      [
+       8.1,
+       11.6
+      ],
+      [
+       8.1,
+       2.6
+      ]
+     ]
+    ]
+   ],
+   "slope": {
+    "arrow": [
+     [
+      8.8,
+      2.6
+     ],
+     [
+      8.8,
+      11.6
+     ]
+    ],
+    "rise": 1.75
+   },
+   "material": "WISE concrete slab",
+   "kind": "ramp"
+  },
+  {
+   "id": "F-R2",
+   "level": "SAV 00 Ground",
+   "type_thickness": 0.2,
+   "offset": 1.75,
+   "loops": [
+    [
+     [
+      "line",
+      [
+       9.5,
+       2.6
+      ],
+      [
+       10.899999999999999,
+       2.6
+      ]
+     ],
+     [
+      "line",
+      [
+       10.899999999999999,
+       2.6
+      ],
+      [
+       10.899999999999999,
+       11.6
+      ]
+     ],
+     [
+      "line",
+      [
+       10.899999999999999,
+       11.6
+      ],
+      [
+       9.5,
+       11.6
+      ]
+     ],
+     [
+      "line",
+      [
+       9.5,
+       11.6
+      ],
+      [
+       9.5,
+       2.6
+      ]
+     ]
+    ]
+   ],
+   "slope": {
+    "arrow": [
+     [
+      10.2,
+      11.6
+     ],
+     [
+      10.2,
+      2.6
+     ]
+    ],
+    "rise": 1.75
+   },
+   "material": "WISE concrete slab",
+   "kind": "ramp"
+  },
+  {
+   "id": "F-R3",
+   "level": "SAV 01 First",
+   "type_thickness": 0.2,
+   "offset": 0.0,
+   "loops": [
+    [
+     [
+      "line",
+      [
+       8.1,
+       2.6
+      ],
+      [
+       9.5,
+       2.6
+      ]
+     ],
+     [
+      "line",
+      [
+       9.5,
+       2.6
+      ],
+      [
+       9.5,
+       11.6
+      ]
+     ],
+     [
+      "line",
+      [
+       9.5,
+       11.6
+      ],
+      [
+       8.1,
+       11.6
+      ]
+     ],
+     [
+      "line",
+      [
+       8.1,
+       11.6
+      ],
+      [
+       8.1,
+       2.6
+      ]
+     ]
+    ]
+   ],
+   "slope": {
+    "arrow": [
+     [
+      8.8,
+      2.6
+     ],
+     [
+      8.8,
+      11.6
+     ]
+    ],
+    "rise": 1.5
+   },
+   "material": "WISE concrete slab",
+   "kind": "ramp"
+  },
+  {
+   "id": "F-R4",
+   "level": "SAV 01 First",
+   "type_thickness": 0.2,
+   "offset": 1.5,
+   "loops": [
+    [
+     [
+      "line",
+      [
+       9.5,
+       2.6
+      ],
+      [
+       10.899999999999999,
+       2.6
+      ]
+     ],
+     [
+      "line",
+      [
+       10.899999999999999,
+       2.6
+      ],
+      [
+       10.899999999999999,
+       11.6
+      ]
+     ],
+     [
+      "line",
+      [
+       10.899999999999999,
+       11.6
+      ],
+      [
+       9.5,
+       11.6
+      ]
+     ],
+     [
+      "line",
+      [
+       9.5,
+       11.6
+      ],
+      [
+       9.5,
+       2.6
+      ]
+     ]
+    ]
+   ],
+   "slope": {
+    "arrow": [
+     [
+      10.2,
+      11.6
+     ],
+     [
+      10.2,
+      2.6
+     ]
+    ],
+    "rise": 1.5
+   },
+   "material": "WISE concrete slab",
+   "kind": "ramp"
+  },
+  {
+   "id": "F-landing0",
+   "level": "SAV 00 Ground",
+   "type_thickness": 0.2,
+   "offset": 1.75,
+   "loops": [
+    [
+     [
+      "line",
+      [
+       8.1,
+       11.6
+      ],
+      [
+       10.899999999999999,
+       11.6
+      ]
+     ],
+     [
+      "line",
+      [
+       10.899999999999999,
+       11.6
+      ],
+      [
+       10.899999999999999,
+       13.0
+      ]
+     ],
+     [
+      "line",
+      [
+       10.899999999999999,
+       13.0
+      ],
+      [
+       8.1,
+       13.0
+      ]
+     ],
+     [
+      "line",
+      [
+       8.1,
+       13.0
+      ],
+      [
+       8.1,
+       11.6
+      ]
+     ]
+    ]
+   ],
+   "material": "WISE concrete slab",
+   "kind": "landing"
+  },
+  {
+   "id": "F-landing1",
+   "level": "SAV 01 First",
+   "type_thickness": 0.2,
+   "offset": 1.5,
+   "loops": [
+    [
+     [
+      "line",
+      [
+       8.1,
+       11.6
+      ],
+      [
+       10.899999999999999,
+       11.6
+      ]
+     ],
+     [
+      "line",
+      [
+       10.899999999999999,
+       11.6
+      ],
+      [
+       10.899999999999999,
+       13.0
+      ]
+     ],
+     [
+      "line",
+      [
+       10.899999999999999,
+       13.0
+      ],
+      [
+       8.1,
+       13.0
+      ]
+     ],
+     [
+      "line",
+      [
+       8.1,
+       13.0
+      ],
+      [
+       8.1,
+       11.6
+      ]
+     ]
+    ]
+   ],
+   "material": "WISE concrete slab",
+   "kind": "landing"
+  },
+  {
+   "id": "F-first",
+   "level": "SAV 01 First",
+   "type_thickness": 0.3,
+   "offset": 0.0,
+   "loops": [
+    [
+     [
+      "line",
+      [
+       -0.15,
+       -1.4
+      ],
+      [
+       19.15,
+       -1.4
+      ]
+     ],
+     [
+      "line",
+      [
+       19.15,
+       -1.4
+      ],
+      [
+       19.15,
+       20.4
+      ]
+     ],
+     [
+      "line",
+      [
+       19.15,
+       20.4
+      ],
+      [
+       -0.15,
+       20.4
+      ]
+     ],
+     [
+      "line",
+      [
+       -0.15,
+       20.4
+      ],
+      [
+       -0.15,
+       -1.4
+      ]
+     ]
+    ],
+    [
+     [
+      "line",
+      [
+       8.1,
+       2.6
+      ],
+      [
+       10.899999999999999,
+       2.6
+      ]
+     ],
+     [
+      "line",
+      [
+       10.899999999999999,
+       2.6
+      ],
+      [
+       10.899999999999999,
+       13.0
+      ]
+     ],
+     [
+      "line",
+      [
+       10.899999999999999,
+       13.0
+      ],
+      [
+       8.1,
+       13.0
+      ]
+     ],
+     [
+      "line",
+      [
+       8.1,
+       13.0
+      ],
+      [
+       8.1,
+       2.6
+      ]
+     ]
+    ],
+    [
+     [
+      "line",
+      [
+       5.95,
+       1.3499999999999999
+      ],
+      [
+       8.05,
+       1.3499999999999999
+      ]
+     ],
+     [
+      "line",
+      [
+       8.05,
+       1.3499999999999999
+      ],
+      [
+       8.05,
+       3.45
+      ]
+     ],
+     [
+      "line",
+      [
+       8.05,
+       3.45
+      ],
+      [
+       5.95,
+       3.45
+      ]
+     ],
+     [
+      "line",
+      [
+       5.95,
+       3.45
+      ],
+      [
+       5.95,
+       1.3499999999999999
+      ]
+     ]
+    ]
+   ],
+   "material": "WISE tile floor"
+  },
+  {
+   "id": "F-roof",
+   "level": "SAV 02 Roof",
+   "type_thickness": 0.3,
+   "offset": 0.0,
+   "loops": [
+    [
+     [
+      "line",
+      [
+       -0.15,
+       -1.4
+      ],
+      [
+       11.0,
+       -1.4
+      ]
+     ],
+     [
+      "line",
+      [
+       11.0,
+       -1.4
+      ],
+      [
+       11.0,
+       14.0
+      ]
+     ],
+     [
+      "line",
+      [
+       11.0,
+       14.0
+      ],
+      [
+       19.15,
+       14.0
+      ]
+     ],
+     [
+      "line",
+      [
+       19.15,
+       14.0
+      ],
+      [
+       19.15,
+       20.4
+      ]
+     ],
+     [
+      "line",
+      [
+       19.15,
+       20.4
+      ],
+      [
+       -0.15,
+       20.4
+      ]
+     ],
+     [
+      "line",
+      [
+       -0.15,
+       20.4
+      ],
+      [
+       -0.15,
+       -1.4
+      ]
+     ]
+    ],
+    [
+     [
+      "line",
+      [
+       8.1,
+       2.6
+      ],
+      [
+       10.899999999999999,
+       2.6
+      ]
+     ],
+     [
+      "line",
+      [
+       10.899999999999999,
+       2.6
+      ],
+      [
+       10.899999999999999,
+       13.0
+      ]
+     ],
+     [
+      "line",
+      [
+       10.899999999999999,
+       13.0
+      ],
+      [
+       8.1,
+       13.0
+      ]
+     ],
+     [
+      "line",
+      [
+       8.1,
+       13.0
+      ],
+      [
+       8.1,
+       2.6
+      ]
+     ]
+    ],
+    [
+     [
+      "line",
+      [
+       5.95,
+       1.3499999999999999
+      ],
+      [
+       8.05,
+       1.3499999999999999
+      ]
+     ],
+     [
+      "line",
+      [
+       8.05,
+       1.3499999999999999
+      ],
+      [
+       8.05,
+       3.45
+      ]
+     ],
+     [
+      "line",
+      [
+       8.05,
+       3.45
+      ],
+      [
+       5.95,
+       3.45
+      ]
+     ],
+     [
+      "line",
+      [
+       5.95,
+       3.45
+      ],
+      [
+       5.95,
+       1.3499999999999999
+      ]
+     ]
+    ]
+   ],
+   "material": "WISE concrete slab"
+  },
+  {
+   "id": "F-site-lawn",
+   "level": "SAV 00 Ground",
+   "type_thickness": 0.1,
+   "offset": -0.06,
+   "loops": [
+    [
+     [
+      "line",
+      [
+       -60.0,
+       -70.0
+      ],
+      [
+       80.0,
+       -70.0
+      ]
+     ],
+     [
+      "line",
+      [
+       80.0,
+       -70.0
+      ],
+      [
+       80.0,
+       70.0
+      ]
+     ],
+     [
+      "line",
+      [
+       80.0,
+       70.0
+      ],
+      [
+       -60.0,
+       70.0
+      ]
+     ],
+     [
+      "line",
+      [
+       -60.0,
+       70.0
+      ],
+      [
+       -60.0,
+       -70.0
+      ]
+     ]
+    ]
+   ],
+   "material": "WISE lawn",
+   "kind": "site"
+  },
+  {
+   "id": "F-site-drive",
+   "level": "SAV 00 Ground",
+   "type_thickness": 0.05,
+   "offset": -0.01,
+   "loops": [
+    [
+     [
+      "line",
+      [
+       -3.0,
+       -4.0
+      ],
+      [
+       7.0,
+       -4.0
+      ]
+     ],
+     [
+      "line",
+      [
+       7.0,
+       -4.0
+      ],
+      [
+       7.0,
+       -60.0
+      ]
+     ],
+     [
+      "line",
+      [
+       7.0,
+       -60.0
+      ],
+      [
+       12.0,
+       -60.0
+      ]
+     ],
+     [
+      "line",
+      [
+       12.0,
+       -60.0
+      ],
+      [
+       12.0,
+       -4.0
+      ]
+     ],
+     [
+      "line",
+      [
+       12.0,
+       -4.0
+      ],
+      [
+       22.0,
+       -4.0
+      ]
+     ],
+     [
+      "line",
+      [
+       22.0,
+       -4.0
+      ],
+      [
+       22.0,
+       23.0
+      ]
+     ],
+     [
+      "line",
+      [
+       22.0,
+       23.0
+      ],
+      [
+       -3.0,
+       23.0
+      ]
+     ],
+     [
+      "line",
+      [
+       -3.0,
+       23.0
+      ],
+      [
+       -3.0,
+       -4.0
+      ]
+     ]
+    ]
+   ],
+   "material": "WISE gravel",
+   "kind": "site"
+  }
+ ],
+ "columns": [
+  {
+   "id": "P00",
+   "level": "SAV 00 Ground",
+   "center": [
+    0.0,
+    0.0
+   ],
+   "d": 0.3,
+   "height": 3.2
+  },
+  {
+   "id": "P01",
+   "level": "SAV 00 Ground",
+   "center": [
+    0.0,
+    4.75
+   ],
+   "d": 0.3,
+   "height": 3.2
+  },
+  {
+   "id": "P02",
+   "level": "SAV 00 Ground",
+   "center": [
+    0.0,
+    9.5
+   ],
+   "d": 0.3,
+   "height": 3.2
+  },
+  {
+   "id": "P03",
+   "level": "SAV 00 Ground",
+   "center": [
+    0.0,
+    14.25
+   ],
+   "d": 0.3,
+   "height": 3.2
+  },
+  {
+   "id": "P04",
+   "level": "SAV 00 Ground",
+   "center": [
+    0.0,
+    19.0
+   ],
+   "d": 0.3,
+   "height": 3.2
+  },
+  {
+   "id": "P10",
+   "level": "SAV 00 Ground",
+   "center": [
+    4.75,
+    0.0
+   ],
+   "d": 0.3,
+   "height": 3.2
+  },
+  {
+   "id": "P11",
+   "level": "SAV 00 Ground",
+   "center": [
+    4.75,
+    4.75
+   ],
+   "d": 0.3,
+   "height": 3.2
+  },
+  {
+   "id": "P12",
+   "level": "SAV 00 Ground",
+   "center": [
+    4.75,
+    9.5
+   ],
+   "d": 0.3,
+   "height": 3.2
+  },
+  {
+   "id": "P13",
+   "level": "SAV 00 Ground",
+   "center": [
+    4.75,
+    14.25
+   ],
+   "d": 0.3,
+   "height": 3.2
+  },
+  {
+   "id": "P14",
+   "level": "SAV 00 Ground",
+   "center": [
+    4.75,
+    19.0
+   ],
+   "d": 0.3,
+   "height": 3.2
+  },
+  {
+   "id": "P20",
+   "level": "SAV 00 Ground",
+   "center": [
+    9.5,
+    0.0
+   ],
+   "d": 0.3,
+   "height": 3.2
+  },
+  {
+   "id": "P21",
+   "level": "SAV 00 Ground",
+   "center": [
+    9.5,
+    4.75
+   ],
+   "d": 0.3,
+   "height": 3.2
+  },
+  {
+   "id": "P22",
+   "level": "SAV 00 Ground",
+   "center": [
+    9.5,
+    9.5
+   ],
+   "d": 0.3,
+   "height": 3.2
+  },
+  {
+   "id": "P23",
+   "level": "SAV 00 Ground",
+   "center": [
+    9.5,
+    14.25
+   ],
+   "d": 0.3,
+   "height": 3.2
+  },
+  {
+   "id": "P24",
+   "level": "SAV 00 Ground",
+   "center": [
+    9.5,
+    19.0
+   ],
+   "d": 0.3,
+   "height": 3.2
+  },
+  {
+   "id": "P30",
+   "level": "SAV 00 Ground",
+   "center": [
+    14.25,
+    0.0
+   ],
+   "d": 0.3,
+   "height": 3.2
+  },
+  {
+   "id": "P31",
+   "level": "SAV 00 Ground",
+   "center": [
+    14.25,
+    4.75
+   ],
+   "d": 0.3,
+   "height": 3.2
+  },
+  {
+   "id": "P32",
+   "level": "SAV 00 Ground",
+   "center": [
+    14.25,
+    9.5
+   ],
+   "d": 0.3,
+   "height": 3.2
+  },
+  {
+   "id": "P33",
+   "level": "SAV 00 Ground",
+   "center": [
+    14.25,
+    14.25
+   ],
+   "d": 0.3,
+   "height": 3.2
+  },
+  {
+   "id": "P34",
+   "level": "SAV 00 Ground",
+   "center": [
+    14.25,
+    19.0
+   ],
+   "d": 0.3,
+   "height": 3.2
+  },
+  {
+   "id": "P40",
+   "level": "SAV 00 Ground",
+   "center": [
+    19.0,
+    0.0
+   ],
+   "d": 0.3,
+   "height": 3.2
+  },
+  {
+   "id": "P41",
+   "level": "SAV 00 Ground",
+   "center": [
+    19.0,
+    4.75
+   ],
+   "d": 0.3,
+   "height": 3.2
+  },
+  {
+   "id": "P42",
+   "level": "SAV 00 Ground",
+   "center": [
+    19.0,
+    9.5
+   ],
+   "d": 0.3,
+   "height": 3.2
+  },
+  {
+   "id": "P43",
+   "level": "SAV 00 Ground",
+   "center": [
+    19.0,
+    14.25
+   ],
+   "d": 0.3,
+   "height": 3.2
+  },
+  {
+   "id": "P44",
+   "level": "SAV 00 Ground",
+   "center": [
+    19.0,
+    19.0
+   ],
+   "d": 0.3,
+   "height": 3.2
+  }
+ ],
+ "stairs": [
+  {
+   "id": "S-spiral",
+   "kind": "spiral",
+   "base_level": "SAV 00 Ground",
+   "top_level": "SAV 02 Roof",
+   "center": [
+    7.0,
+    2.4
+   ],
+   "radius": 0.95,
+   "width": 0.8,
+   "start_angle": 90.0,
+   "clockwise": false
+  }
+ ],
+ "parapets": [
+  {
+   "id": "PA-R1-8.10",
+   "p0": [
+    8.1,
+    2.6,
+    0.0
+   ],
+   "p1": [
+    8.1,
+    11.6,
+    1.75
+   ],
+   "height": 1.0,
+   "thickness": 0.1
+  },
+  {
+   "id": "PA-R1-9.50",
+   "p0": [
+    9.5,
+    2.6,
+    0.0
+   ],
+   "p1": [
+    9.5,
+    11.6,
+    1.75
+   ],
+   "height": 1.0,
+   "thickness": 0.1
+  },
+  {
+   "id": "PA-R2-10.90",
+   "p0": [
+    10.899999999999999,
+    11.6,
+    1.75
+   ],
+   "p1": [
+    10.899999999999999,
+    2.6,
+    3.5
+   ],
+   "height": 1.0,
+   "thickness": 0.1
+  },
+  {
+   "id": "PA-R3-8.10",
+   "p0": [
+    8.1,
+    2.6,
+    3.5
+   ],
+   "p1": [
+    8.1,
+    11.6,
+    5.0
+   ],
+   "height": 1.0,
+   "thickness": 0.1
+  },
+  {
+   "id": "PA-R3-9.50",
+   "p0": [
+    9.5,
+    2.6,
+    3.5
+   ],
+   "p1": [
+    9.5,
+    11.6,
+    5.0
+   ],
+   "height": 1.0,
+   "thickness": 0.1
+  },
+  {
+   "id": "PA-R4-10.90",
+   "p0": [
+    10.899999999999999,
+    11.6,
+    5.0
+   ],
+   "p1": [
+    10.899999999999999,
+    2.6,
+    6.5
+   ],
+   "height": 1.0,
+   "thickness": 0.1
+  }
+ ],
+ "doors": [
+  {
+   "wall": "W-g-hallback",
+   "at": 11.8,
+   "width": 0.9,
+   "height": 2.1
+  },
+  {
+   "wall": "W-g-hallback",
+   "at": 5.0,
+   "width": 0.8,
+   "height": 2.1
+  },
+  {
+   "wall": "W-1-corr",
+   "at": 2.5,
+   "width": 0.85,
+   "height": 2.1
+  },
+  {
+   "wall": "W-1-corr",
+   "at": 6.5,
+   "width": 0.85,
+   "height": 2.1
+  },
+  {
+   "wall": "W-1-corr",
+   "at": 11.5,
+   "width": 0.85,
+   "height": 2.1
+  },
+  {
+   "wall": "W-1-salon-s",
+   "at": 2.6,
+   "width": 0.85,
+   "height": 2.1
+  },
+  {
+   "wall": "W-1-bath",
+   "at": 1.4,
+   "width": 0.85,
+   "height": 2.1
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Entrance hall",
+   "level": "SAV 00 Ground",
+   "point": [
+    12.5,
+    6.0
+   ]
+  },
+  {
+   "name": "Garage",
+   "level": "SAV 00 Ground",
+   "point": [
+    13.0,
+    16.1
+   ]
+  },
+  {
+   "name": "Chauffeur",
+   "level": "SAV 00 Ground",
+   "point": [
+    6.0,
+    17.6
+   ]
+  },
+  {
+   "name": "Staff and laundry",
+   "level": "SAV 00 Ground",
+   "point": [
+    6.0,
+    14.6
+   ]
+  },
+  {
+   "name": "Salon",
+   "level": "SAV 01 First",
+   "point": [
+    10.0,
+    17.0
+   ]
+  },
+  {
+   "name": "Kitchen",
+   "level": "SAV 01 First",
+   "point": [
+    2.4,
+    17.0
+   ]
+  },
+  {
+   "name": "Son's bedroom",
+   "level": "SAV 01 First",
+   "point": [
+    3.0,
+    1.5
+   ]
+  },
+  {
+   "name": "Guest bedroom",
+   "level": "SAV 01 First",
+   "point": [
+    3.0,
+    6.5
+   ]
+  },
+  {
+   "name": "Master bathroom",
+   "level": "SAV 01 First",
+   "point": [
+    1.6,
+    10.0
+   ]
+  },
+  {
+   "name": "Master bedroom",
+   "level": "SAV 01 First",
+   "point": [
+    4.3,
+    12.6
+   ]
+  }
+ ],
+ "cameras": [
+  {
+   "name": "WISE 01 arrival",
+   "eye": [
+    24.0,
+    -16.0,
+    1.4
+   ],
+   "target": [
+    9.5,
+    6.0,
+    3.6
+   ],
+   "fov": 60
+  },
+  {
+   "name": "WISE 02 under the pilotis",
+   "eye": [
+    17.8,
+    2.0,
+    1.6
+   ],
+   "target": [
+    6.0,
+    -1.0,
+    1.4
+   ],
+   "fov": 70
+  },
+  {
+   "name": "WISE 03 entrance hall",
+   "eye": [
+    9.5,
+    0.9,
+    1.6
+   ],
+   "target": [
+    9.5,
+    10.0,
+    2.4
+   ],
+   "fov": 75
+  },
+  {
+   "name": "WISE 04 ramp",
+   "eye": [
+    8.8,
+    3.2,
+    1.9000000000000001
+   ],
+   "target": [
+    8.8,
+    11.6,
+    3.35
+   ],
+   "fov": 75
+  },
+  {
+   "name": "WISE 05 salon",
+   "eye": [
+    6.2,
+    19.0,
+    5.1
+   ],
+   "target": [
+    16.0,
+    9.0,
+    4.8
+   ],
+   "fov": 75
+  },
+  {
+   "name": "WISE 06 hanging garden",
+   "eye": [
+    18.2,
+    13.2,
+    5.1
+   ],
+   "target": [
+    9.0,
+    3.0,
+    5.7
+   ],
+   "fov": 75
+  },
+  {
+   "name": "WISE 07 ramp to the roof",
+   "eye": [
+    8.8,
+    3.2,
+    5.4
+   ],
+   "target": [
+    8.8,
+    11.6,
+    8.1
+   ],
+   "fov": 75
+  },
+  {
+   "name": "WISE 08 solarium",
+   "eye": [
+    6.5,
+    9.0,
+    8.1
+   ],
+   "target": [
+    6.0,
+    -4.0,
+    7.9
+   ],
+   "fov": 70
+  },
+  {
+   "name": "WISE 09 aerial",
+   "eye": [
+    40.0,
+    -30.0,
+    24.0
+   ],
+   "target": [
+    9.5,
+    9.5,
+    3.0
+   ],
+   "fov": 45
+  }
+ ],
+ "notes": [
+  "pilotis: 5 x 5 on the published 4.75 m grid; 0.30 m diameter assumed; box overhangs 1.25 m at the two end facades (derived from the 21.5 x 19 m secondary footprint)",
+  "ground floor: glazed curve radius 7.1 m (assumed) so a car can drive round it under the box without reversing (published idea, no radius published); service walls dark green (assumed)",
+  "ramp: 4 flights of 9.0 m (secondary figure 1.5 x 9 m), 1.4 m wide (assumed), slopes 19% for the first two and 17% for the last two (derived from the assumed levels); low white parapets 1.0 m",
+  "spiral stair: beside the ramp (published), centre, radius and width assumed",
+  "box: walls on the column lines in x, overhanging 1.25 m in y; top at 6.90 m (secondary); strip window band sill +1.00 m, 1.10 m high (assumed)",
+  "first floor: salon about 89 m2 behind a two-pane glass wall to the hanging garden; the garden about 122 m2; bedroom and kitchen layout simplified (assumed)",
+  "roof: solarium screens curved on plan (published), about 3.0 m high with a framed opening (assumed shape)",
+  "site: lawn and a gravel drive under the box are illustrative, not the real garden"
+ ]
+}
