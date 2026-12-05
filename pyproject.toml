@@ -1,0 +1,13 @@
+[project]
+name = "grasshopper-revit-mcp"
+version = "0.5.0"
+description = "MCP server and agent skills that write Grasshopper definitions from text and images, verify them in Rhino, generate in-family variants and push native elements to Revit through Rhino.Inside.Revit."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "Gideon Wise" }]
+keywords = ["grasshopper", "rhino", "revit", "rhino-inside-revit", "mcp", "claude", "parametric-design", "ai", "architecture", "bim"]
+dependencies = []
+
+[project.scripts]
+grasshopper-revit-mcp = "server.gh_revit_mcp:serve"

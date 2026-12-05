@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "grasshopper-revit": {
+      "command": "python",
+      "args": ["server/gh_revit_mcp.py"]
+    }
+  }
+}
