@@ -1,0 +1,5 @@
+#! python3
+import os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import gh_listener
+gh_listener.stop()
