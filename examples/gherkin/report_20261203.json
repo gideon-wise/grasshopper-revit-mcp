@@ -1,0 +1,639 @@
+{
+  "family_file": "<repo>\\families\\gherkin.family.json",
+  "started": "20261203_234738",
+  "steps": [
+    {
+      "ok": true,
+      "gate": "blocked",
+      "open": [
+        "parameters.q_below: assumed 2.0, needs approval",
+        "parameters.lens_radius: assumed 1.2, needs approval",
+        "parameters.lightwell_width_deg: assumed 20.0, needs approval",
+        "parameters.lightwell_depth: assumed 9.5, needs approval",
+        "parameters.slab_thickness: assumed 0.3, needs approval",
+        "parameters.member_radius: assumed 0.25, needs approval"
+      ],
+      "errors": [],
+      "step": "rules",
+      "t": 0.0
+    },
+    {
+      "ok": true,
+      "objects": 26,
+      "wires": 25,
+      "undo": true,
+      "errors": null,
+      "solve": {
+        "seconds": 0.742,
+        "messages": {
+          "errors": [],
+          "warnings": []
+        }
+      },
+      "step": "apply",
+      "t": 0.91
+    },
+    {
+      "ok": true,
+      "measured": {
+        "floor_count": 41,
+        "plates_closed_planar": 41,
+        "top_level_z": 167.10000000000002,
+        "top_rotation_deg": -200.16962409596297,
+        "base_area": 1640.0548919670964,
+        "top_area": 419.46610313085876,
+        "top_scale": 0.5057306135872934,
+        "widest_diameter": 56.149999991434626,
+        "widest_level": 17,
+        "area_match_oracle": 1.000000002752274,
+        "gh_errors": 0,
+        "gh_warnings": 0,
+        "plates_tree": {
+          "paths": 1,
+          "items": 41
+        },
+        "diagrid_members": 720
+      },
+      "oracle": {
+        "floor_count": 41,
+        "top_level_z": 167.10000000000002,
+        "top_rotation_deg": -200.0,
+        "widest_diameter": 56.14999999143461,
+        "widest_level": 17,
+        "base_diameter": 49.0,
+        "top_diameter": 26.5,
+        "base_area": 1640.0548919670969,
+        "top_area": 419.466103130859,
+        "total_plate_area": 66047.72838615024,
+        "diagrid_members": 720
+      },
+      "asserts": [
+        {
+          "metric": "floor_count",
+          "got": 41,
+          "expected": 41,
+          "status": "PASS"
+        },
+        {
+          "metric": "top_level_z",
+          "got": 167.10000000000002,
+          "expected": 167.1,
+          "rel_tol": 0.005,
+          "status": "PASS",
+          "note": "top occupied floor, nsc"
+        },
+        {
+          "metric": "widest_diameter",
+          "got": 56.149999991434626,
+          "expected": 56.15,
+          "rel_tol": 0.005,
+          "status": "PASS",
+          "note": "nsc, level 17"
+        },
+        {
+          "metric": "widest_level",
+          "got": 17,
+          "expected": 17,
+          "status": "PASS"
+        },
+        {
+          "metric": "top_rotation_deg",
+          "got": -200.16962409596297,
+          "expected": -200,
+          "rel_tol": 0.01,
+          "status": "PASS",
+          "note": "40 floors x 5 degrees, clockwise"
+        },
+        {
+          "metric": "gh_errors",
+          "got": 0,
+          "expected": 0,
+          "status": "PASS"
+        },
+        {
+          "metric": "plates_closed_planar",
+          "got": 41,
+          "expected": 41,
+          "status": "PASS"
+        },
+        {
+          "metric": "area_match_oracle",
+          "got": 1.000000002752274,
+          "expected": [
+            0.999,
+            1.001
+          ],
+          "status": "PASS",
+          "note": "Grasshopper plate areas / pure-Python areas, worst case"
+        },
+        {
+          "metric": "diagrid_members",
+          "got": 720,
+          "expected": 720,
+          "status": "PASS",
+          "note": "21 node rings, 18 nodes, 2 diagonals per node per band"
+        }
+      ],
+      "messages": {
+        "errors": [],
+        "warnings": []
+      },
+      "step": "checks",
+      "t": 1.38
+    },
+    {
+      "ok": true,
+      "results": [
+        {
+          "knob": "r_max",
+          "value": 26.0,
+          "floor_count": 41,
+          "errors": 0,
+          "area_match_oracle": 1.0000000031043512
+        },
+        {
+          "knob": "r_max",
+          "value": 31.0,
+          "floor_count": 41,
+          "errors": 0,
+          "area_match_oracle": 1.000000003141269
+        },
+        {
+          "knob": "z_max_frac",
+          "value": 0.35,
+          "floor_count": 41,
+          "errors": 0,
+          "area_match_oracle": 1.0000000031847573
+        },
+        {
+          "knob": "z_max_frac",
+          "value": 0.5,
+          "floor_count": 41,
+          "errors": 0,
+          "area_match_oracle": 1.0000000030066913
+        },
+        {
+          "knob": "q_below",
+          "value": 1.6,
+          "floor_count": 41,
+          "errors": 0,
+          "area_match_oracle": 1.000000002752274
+        },
+        {
+          "knob": "q_below",
+          "value": 2.6,
+          "floor_count": 41,
+          "errors": 0,
+          "area_match_oracle": 1.000000002752274
+        },
+        {
+          "knob": "lightwells",
+          "value": 5,
+          "floor_count": 41,
+          "errors": 0,
+          "area_match_oracle": 1.0000000010299717
+        },
+        {
+          "knob": "lightwells",
+          "value": 7,
+          "floor_count": 41,
+          "errors": 0,
+          "area_match_oracle": 1.0000000011367074
+        },
+        {
+          "knob": "twist_per_floor",
+          "value": -7.0,
+          "floor_count": 41,
+          "errors": 0,
+          "area_match_oracle": 1.0000000031216134
+        },
+        {
+          "knob": "twist_per_floor",
+          "value": -3.0,
+          "floor_count": 41,
+          "errors": 0,
+          "area_match_oracle": 1.0000000031216132
+        },
+        {
+          "knob": "lightwell_width_deg",
+          "value": 15.0,
+          "floor_count": 41,
+          "errors": 0,
+          "area_match_oracle": 1.0000000039154961
+        },
+        {
+          "knob": "lightwell_width_deg",
+          "value": 25.0,
+          "floor_count": 41,
+          "errors": 0,
+          "area_match_oracle": 1.0000000027560383
+        },
+        {
+          "knob": "lightwell_depth",
+          "value": 8.0,
+          "floor_count": 41,
+          "errors": 0,
+          "area_match_oracle": 1.0000000028827112
+        },
+        {
+          "knob": "lightwell_depth",
+          "value": 11.0,
+          "floor_count": 41,
+          "errors": 0,
+          "area_match_oracle": 1.000000003181632
+        },
+        {
+          "knob": "nodes",
+          "value": 14,
+          "floor_count": 41,
+          "errors": 0,
+          "area_match_oracle": 1.000000002752274
+        },
+        {
+          "knob": "nodes",
+          "value": 22,
+          "floor_count": 41,
+          "errors": 0,
+          "area_match_oracle": 1.000000002752274
+        }
+      ],
+      "step": "sweep",
+      "t": 20.42
+    },
+    {
+      "ok": true,
+      "bakes": [
+        {
+          "baked": 41,
+          "replaced": 0,
+          "layer": "WISE::GH_gherkin::plates"
+        },
+        {
+          "baked": 41,
+          "replaced": 0,
+          "layer": "WISE::GH_gherkin::slabs"
+        },
+        {
+          "baked": 1,
+          "replaced": 0,
+          "layer": "WISE::GH_gherkin::skin"
+        },
+        {
+          "baked": 720,
+          "replaced": 0,
+          "layer": "WISE::GH_gherkin::diagrid"
+        }
+      ],
+      "step": "bake",
+      "t": 20.83
+    },
+    {
+      "ok": true,
+      "seed": 7,
+      "sampled": 12,
+      "in_family": 12,
+      "front": [
+        "v10",
+        "v05",
+        "v06"
+      ],
+      "picks": [
+        {
+          "id": "v10",
+          "overrides": {
+            "r_max": 30.0,
+            "z_max_frac": 0.49,
+            "q_below": 2.1,
+            "lightwells": 7,
+            "twist_per_floor": -5.5,
+            "lightwell_width_deg": 15,
+            "lightwell_depth": 8.5,
+            "nodes": 15
+          },
+          "novelty": 0.341,
+          "similarity": 0.918,
+          "floor_count": 41,
+          "errors": 0,
+          "area_match_oracle": 1.0000000035768197,
+          "top_rotation_deg": -220.03544080075588,
+          "baked": [
+            1,
+            41,
+            600
+          ],
+          "offset": [
+            150.0,
+            -300.0,
+            0.0
+          ]
+        },
+        {
+          "id": "v05",
+          "overrides": {
+            "r_max": 28.0,
+            "z_max_frac": 0.41,
+            "q_below": 2.2,
+            "lightwells": 5,
+            "twist_per_floor": -6.5,
+            "lightwell_width_deg": 19,
+            "lightwell_depth": 9.0,
+            "nodes": 22
+          },
+          "novelty": 0.248,
+          "similarity": 0.924,
+          "floor_count": 41,
+          "errors": 0,
+          "area_match_oracle": 0.9999999993356473,
+          "top_rotation_deg": -260.02110902810205,
+          "baked": [
+            1,
+            41,
+            880
+          ],
+          "offset": [
+            300.0,
+            -300.0,
+            0.0
+          ]
+        },
+        {
+          "id": "v06",
+          "overrides": {
+            "r_max": 30.5,
+            "z_max_frac": 0.42,
+            "q_below": 1.9,
+            "lightwells": 6,
+            "twist_per_floor": -5.5,
+            "lightwell_width_deg": 22,
+            "lightwell_depth": 11.0,
+            "nodes": 20
+          },
+          "novelty": 0.215,
+          "similarity": 0.957,
+          "floor_count": 41,
+          "errors": 0,
+          "area_match_oracle": 1.0000000048485618,
+          "top_rotation_deg": -219.77722281309366,
+          "baked": [
+            1,
+            41,
+            800
+          ],
+          "offset": [
+            450.0,
+            -300.0,
+            0.0
+          ]
+        }
+      ],
+      "all_scores": [
+        {
+          "id": "v01",
+          "overrides": {
+            "r_max": 29.25,
+            "z_max_frac": 0.48,
+            "q_below": 2.4,
+            "lightwells": 6,
+            "twist_per_floor": -3.5,
+            "lightwell_width_deg": 18,
+            "lightwell_depth": 10.0,
+            "nodes": 16
+          },
+          "novelty": 0.246,
+          "similarity": 0.897,
+          "in_family": true,
+          "on_front": false,
+          "why": []
+        },
+        {
+          "id": "v02",
+          "overrides": {
+            "r_max": 29.25,
+            "z_max_frac": 0.38,
+            "q_below": 2.0,
+            "lightwells": 6,
+            "twist_per_floor": -6.5,
+            "lightwell_width_deg": 17,
+            "lightwell_depth": 8.5,
+            "nodes": 15
+          },
+          "novelty": 0.243,
+          "similarity": 0.911,
+          "in_family": true,
+          "on_front": false,
+          "why": []
+        },
+        {
+          "id": "v03",
+          "overrides": {
+            "r_max": 27.0,
+            "z_max_frac": 0.46,
+            "q_below": 2.5,
+            "lightwells": 5,
+            "twist_per_floor": -7.0,
+            "lightwell_width_deg": 16,
+            "lightwell_depth": 10.5,
+            "nodes": 18
+          },
+          "novelty": 0.332,
+          "similarity": 0.917,
+          "in_family": true,
+          "on_front": false,
+          "why": []
+        },
+        {
+          "id": "v04",
+          "overrides": {
+            "r_max": 30.25,
+            "z_max_frac": 0.43,
+            "q_below": 1.6,
+            "lightwells": 7,
+            "twist_per_floor": -4.0,
+            "lightwell_width_deg": 25,
+            "lightwell_depth": 8.0,
+            "nodes": 19
+          },
+          "novelty": 0.34,
+          "similarity": 0.908,
+          "in_family": true,
+          "on_front": false,
+          "why": []
+        },
+        {
+          "id": "v05",
+          "overrides": {
+            "r_max": 28.0,
+            "z_max_frac": 0.41,
+            "q_below": 2.2,
+            "lightwells": 5,
+            "twist_per_floor": -6.5,
+            "lightwell_width_deg": 19,
+            "lightwell_depth": 9.0,
+            "nodes": 22
+          },
+          "novelty": 0.248,
+          "similarity": 0.924,
+          "in_family": true,
+          "on_front": true,
+          "why": []
+        },
+        {
+          "id": "v06",
+          "overrides": {
+            "r_max": 30.5,
+            "z_max_frac": 0.42,
+            "q_below": 1.9,
+            "lightwells": 6,
+            "twist_per_floor": -5.5,
+            "lightwell_width_deg": 22,
+            "lightwell_depth": 11.0,
+            "nodes": 20
+          },
+          "novelty": 0.215,
+          "similarity": 0.957,
+          "in_family": true,
+          "on_front": true,
+          "why": []
+        },
+        {
+          "id": "v07",
+          "overrides": {
+            "r_max": 28.25,
+            "z_max_frac": 0.44,
+            "q_below": 2.6,
+            "lightwells": 6,
+            "twist_per_floor": -4.5,
+            "lightwell_width_deg": 18,
+            "lightwell_depth": 10.0,
+            "nodes": 18
+          },
+          "novelty": 0.15,
+          "similarity": 0.931,
+          "in_family": true,
+          "on_front": false,
+          "why": []
+        },
+        {
+          "id": "v08",
+          "overrides": {
+            "r_max": 27.25,
+            "z_max_frac": 0.39,
+            "q_below": 2.0,
+            "lightwells": 7,
+            "twist_per_floor": -5.5,
+            "lightwell_width_deg": 20,
+            "lightwell_depth": 9.5,
+            "nodes": 17
+          },
+          "novelty": 0.147,
+          "similarity": 0.909,
+          "in_family": true,
+          "on_front": false,
+          "why": []
+        },
+        {
+          "id": "v09",
+          "overrides": {
+            "r_max": 26.5,
+            "z_max_frac": 0.35,
+            "q_below": 1.8,
+            "lightwells": 6,
+            "twist_per_floor": -3.0,
+            "lightwell_width_deg": 21,
+            "lightwell_depth": 9.0,
+            "nodes": 21
+          },
+          "novelty": 0.273,
+          "similarity": 0.894,
+          "in_family": true,
+          "on_front": false,
+          "why": []
+        },
+        {
+          "id": "v10",
+          "overrides": {
+            "r_max": 30.0,
+            "z_max_frac": 0.49,
+            "q_below": 2.1,
+            "lightwells": 7,
+            "twist_per_floor": -5.5,
+            "lightwell_width_deg": 15,
+            "lightwell_depth": 8.5,
+            "nodes": 15
+          },
+          "novelty": 0.341,
+          "similarity": 0.918,
+          "in_family": true,
+          "on_front": true,
+          "why": []
+        },
+        {
+          "id": "v11",
+          "overrides": {
+            "r_max": 26.25,
+            "z_max_frac": 0.46,
+            "q_below": 2.3,
+            "lightwells": 6,
+            "twist_per_floor": -4.5,
+            "lightwell_width_deg": 23,
+            "lightwell_depth": 9.5,
+            "nodes": 19
+          },
+          "novelty": 0.178,
+          "similarity": 0.948,
+          "in_family": true,
+          "on_front": false,
+          "why": []
+        },
+        {
+          "id": "v12",
+          "overrides": {
+            "r_max": 28.5,
+            "z_max_frac": 0.37,
+            "q_below": 1.7,
+            "lightwells": 5,
+            "twist_per_floor": -5.0,
+            "lightwell_width_deg": 23,
+            "lightwell_depth": 10.5,
+            "nodes": 16
+          },
+          "novelty": 0.27,
+          "similarity": 0.91,
+          "in_family": true,
+          "on_front": false,
+          "why": []
+        }
+      ],
+      "step": "variants",
+      "t": 26.59
+    },
+    {
+      "ok": true,
+      "files": [
+        {
+          "saved": true,
+          "path": "<repo>\\examples\\gherkin\\out\\gherkin_family_20261203_234738.gh"
+        },
+        {
+          "saved": true,
+          "path": "<repo>\\examples\\gherkin\\out\\gherkin_family_20261203_234738.ghx"
+        },
+        {
+          "path": "<repo>\\examples\\gherkin\\out\\gherkin_and_variants_20261203_234738.png",
+          "view": "Perspective"
+        },
+        {
+          "path": "<repo>\\examples\\gherkin\\out\\gherkin_canvas_20261203_234738.png",
+          "size": [
+            1410,
+            862
+          ]
+        }
+      ],
+      "step": "files",
+      "t": 28.16
+    }
+  ],
+  "seconds": 28.17,
+  "verdict": "PASS"
+}
