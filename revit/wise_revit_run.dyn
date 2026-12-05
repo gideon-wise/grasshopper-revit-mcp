@@ -1,0 +1,273 @@
+{
+  "Uuid": "7f1c2b9e-4d3a-4b6e-9a51-0c2d8e6f1a7b",
+  "IsCustomNode": false,
+  "Description": "grasshopper-revit-mcp: levels, native floors and massing from verified family exchange files. Set the repo folder, leave Mode on dry first, then build.",
+  "Name": "wise_revit_run",
+  "ElementResolver": {
+    "ResolutionMap": {}
+  },
+  "Inputs": [],
+  "Outputs": [],
+  "Nodes": [
+    {
+      "ConcreteType": "CoreNodeModels.Input.StringInput, CoreNodeModels",
+      "NodeType": "StringInputNode",
+      "InputValue": "C:\\path\\to\\grasshopper-revit-mcp",
+      "Id": "1aa6b49691ad4ba6b025ee2f3e8e8671",
+      "Inputs": [],
+      "Outputs": [
+        {
+          "Id": "979f7a92bbc04cfda117dd41c25c367e",
+          "Name": "",
+          "Description": "String",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Replication": "Disabled",
+      "Description": "Creates a string."
+    },
+    {
+      "ConcreteType": "CoreNodeModels.Input.StringInput, CoreNodeModels",
+      "NodeType": "StringInputNode",
+      "InputValue": "revit_probe_types",
+      "Id": "8ed011fcce374458a7ce78ac077be6b6",
+      "Inputs": [],
+      "Outputs": [
+        {
+          "Id": "1b7890d4e5a1401db52ea9ec66427365",
+          "Name": "",
+          "Description": "String",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Replication": "Disabled",
+      "Description": "Creates a string."
+    },
+    {
+      "ConcreteType": "CoreNodeModels.Input.StringInput, CoreNodeModels",
+      "NodeType": "StringInputNode",
+      "InputValue": "{}",
+      "Id": "e425056ea0994fb9b12f8b3d8e1817a9",
+      "Inputs": [],
+      "Outputs": [
+        {
+          "Id": "a77429880d2c4b63adc403aee253a3ca",
+          "Name": "",
+          "Description": "String",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Replication": "Disabled",
+      "Description": "Creates a string."
+    },
+    {
+      "ConcreteType": "PythonNodeModels.PythonNode, PythonNodeModels",
+      "Code": "# grasshopper-revit-mcp: run one Revit-side module from the repo and return its JSON report.\n# IN[0] repo folder, IN[1] module name in <repo>/revit (e.g. revit_plan), IN[2] JSON arguments for module.run(...)\nimport sys, os, json, importlib\nrepo = str(IN[0]).strip().rstrip(\"\\\\/\")\nname = str(IN[1]).strip()\nargs = json.loads(str(IN[2]).strip() or \"{}\") if IN[2] else {}\nsys.path.insert(0, os.path.join(repo, \"revit\"))\nmod = importlib.import_module(name)\nimportlib.reload(mod)\nargs.setdefault(\"repo\", repo)\nOUT = json.dumps(mod.run(**args), indent=1, default=str)\n",
+      "Engine": "CPython3",
+      "EngineName": "CPython3",
+      "VariableInputPorts": true,
+      "NodeType": "PythonScriptNode",
+      "Id": "91eb7ebffe44488c9c79c23d8ce45572",
+      "Inputs": [
+        {
+          "Id": "0b8d4d3b91ac47978a09b6f735937e23",
+          "Name": "IN[0]",
+          "Description": "Input #0",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        },
+        {
+          "Id": "93575608bf634ec594688e067b200a7e",
+          "Name": "IN[1]",
+          "Description": "Input #1",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        },
+        {
+          "Id": "d4d46903eb76436e8fd25ef047afa74e",
+          "Name": "IN[2]",
+          "Description": "Input #2",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Outputs": [
+        {
+          "Id": "f2f4ec92c6844a31a9e527a8724108b4",
+          "Name": "OUT",
+          "Description": "Result of the python script",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Replication": "Disabled",
+      "Description": "Runs an embedded Python script."
+    },
+    {
+      "ConcreteType": "CoreNodeModels.Watch, CoreNodeModels",
+      "WatchWidth": 600.0,
+      "WatchHeight": 500.0,
+      "NodeType": "ExtensionNode",
+      "Id": "06af1d722247430a881e01da18e1e584",
+      "Inputs": [
+        {
+          "Id": "427138fbeba5425a900edd38d04f9d6d",
+          "Name": "",
+          "Description": "Node to show output from",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Outputs": [
+        {
+          "Id": "3df9c8c255924950af29190e02e935e2",
+          "Name": "",
+          "Description": "Node output",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Replication": "Disabled",
+      "Description": "Visualizes a node's output"
+    }
+  ],
+  "Connectors": [
+    {
+      "Start": "979f7a92bbc04cfda117dd41c25c367e",
+      "End": "0b8d4d3b91ac47978a09b6f735937e23",
+      "Id": "f7c4058c73014d8dba2a4b3ef967bd45",
+      "IsHidden": "False"
+    },
+    {
+      "Start": "1b7890d4e5a1401db52ea9ec66427365",
+      "End": "93575608bf634ec594688e067b200a7e",
+      "Id": "7a13e37ac9b54e85a621ab2ea7d418c6",
+      "IsHidden": "False"
+    },
+    {
+      "Start": "a77429880d2c4b63adc403aee253a3ca",
+      "End": "d4d46903eb76436e8fd25ef047afa74e",
+      "Id": "5c9f348bac984143bb7c8b5d8d23f87e",
+      "IsHidden": "False"
+    },
+    {
+      "Start": "f2f4ec92c6844a31a9e527a8724108b4",
+      "End": "427138fbeba5425a900edd38d04f9d6d",
+      "Id": "4ec14fdf20ea47cbb2345fc2aa894b0f",
+      "IsHidden": "False"
+    }
+  ],
+  "Dependencies": [],
+  "NodeLibraryDependencies": [],
+  "Thumbnail": "",
+  "GraphDocumentationURL": null,
+  "ExtensionWorkspaceData": [],
+  "Author": "Gideon Wise",
+  "Linting": {
+    "activeLinter": "None",
+    "activeLinterId": "7b75fb44-43fd-4631-a878-29f4d5d8399a",
+    "warningCount": 0,
+    "errorCount": 0
+  },
+  "Bindings": [],
+  "View": {
+    "Dynamo": {
+      "ScaleFactor": 1.0,
+      "HasRunWithoutCrash": false,
+      "IsVisibleInDynamoLibrary": true,
+      "Version": "3.0.0.0",
+      "RunType": "Manual",
+      "RunPeriod": "1000"
+    },
+    "Camera": {
+      "Name": "_Background Preview",
+      "EyeX": -17.0,
+      "EyeY": 24.0,
+      "EyeZ": 50.0,
+      "LookX": 12.0,
+      "LookY": -13.0,
+      "LookZ": -58.0,
+      "UpX": 0.0,
+      "UpY": 1.0,
+      "UpZ": 0.0
+    },
+    "ConnectorPins": [],
+    "NodeViews": [
+      {
+        "Id": "1aa6b49691ad4ba6b025ee2f3e8e8671",
+        "Name": "Repo folder",
+        "IsSetAsInput": true,
+        "IsSetAsOutput": false,
+        "Excluded": false,
+        "ShowGeometry": true,
+        "X": 0.0,
+        "Y": -200.0
+      },
+      {
+        "Id": "8ed011fcce374458a7ce78ac077be6b6",
+        "Name": "Module",
+        "IsSetAsInput": true,
+        "IsSetAsOutput": false,
+        "Excluded": false,
+        "ShowGeometry": true,
+        "X": 0.0,
+        "Y": 0.0
+      },
+      {
+        "Id": "e425056ea0994fb9b12f8b3d8e1817a9",
+        "Name": "Arguments (JSON)",
+        "IsSetAsInput": true,
+        "IsSetAsOutput": false,
+        "Excluded": false,
+        "ShowGeometry": true,
+        "X": 0.0,
+        "Y": 200.0
+      },
+      {
+        "Id": "91eb7ebffe44488c9c79c23d8ce45572",
+        "Name": "Run module",
+        "IsSetAsInput": false,
+        "IsSetAsOutput": true,
+        "Excluded": false,
+        "ShowGeometry": true,
+        "X": 450.0,
+        "Y": 0.0
+      },
+      {
+        "Id": "06af1d722247430a881e01da18e1e584",
+        "Name": "Report",
+        "IsSetAsInput": false,
+        "IsSetAsOutput": false,
+        "Excluded": false,
+        "ShowGeometry": true,
+        "X": 800.0,
+        "Y": 0.0
+      }
+    ],
+    "Annotations": [],
+    "X": 100.0,
+    "Y": 300.0,
+    "Zoom": 0.8
+  }
+}

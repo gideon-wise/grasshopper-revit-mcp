@@ -1,0 +1,273 @@
+{
+  "Uuid": "cd308dac-9138-419a-a00c-6cf8d3a1101e",
+  "IsCustomNode": false,
+  "Description": "grasshopper-revit-mcp: export film frames (section box rising, slow orbit) of the towers from a dedicated 3D view.",
+  "Name": "wise_revit_film",
+  "ElementResolver": {
+    "ResolutionMap": {}
+  },
+  "Inputs": [],
+  "Outputs": [],
+  "Nodes": [
+    {
+      "ConcreteType": "CoreNodeModels.Input.StringInput, CoreNodeModels",
+      "NodeType": "StringInputNode",
+      "InputValue": "C:\\path\\to\\grasshopper-revit-mcp",
+      "Id": "b48165a0bfb143b6bef3d423078b91c8",
+      "Inputs": [],
+      "Outputs": [
+        {
+          "Id": "bcd96e39d5964e3db43206e155f3f142",
+          "Name": "",
+          "Description": "String",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Replication": "Disabled",
+      "Description": "Creates a string."
+    },
+    {
+      "ConcreteType": "CoreNodeModels.Input.StringInput, CoreNodeModels",
+      "NodeType": "StringInputNode",
+      "InputValue": "grow, orbit",
+      "Id": "014821abd8c04987aec000e975c92771",
+      "Inputs": [],
+      "Outputs": [
+        {
+          "Id": "6a4f4c79ea1b4e0d8710b2f3f1383760",
+          "Name": "",
+          "Description": "String",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Replication": "Disabled",
+      "Description": "Creates a string."
+    },
+    {
+      "ConcreteType": "CoreNodeModels.Input.StringInput, CoreNodeModels",
+      "NodeType": "StringInputNode",
+      "InputValue": "test",
+      "Id": "c448d154d2164779a51156250276c210",
+      "Inputs": [],
+      "Outputs": [
+        {
+          "Id": "b681d0cd3f9849fab6bf778c1780b92b",
+          "Name": "",
+          "Description": "String",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Replication": "Disabled",
+      "Description": "Creates a string."
+    },
+    {
+      "ConcreteType": "PythonNodeModels.PythonNode, PythonNodeModels",
+      "Code": "# grasshopper-revit-mcp: film frames of the towers from Revit (changes only the \"WISE film\" view, never saves).\n# IN[0] repo folder, IN[1] shots (grow, orbit), IN[2] quality: test (3 frames per shot) | full\nimport sys, os, json, importlib\nrepo = str(IN[0]).strip().rstrip(\"\\\\/\")\nshots = str(IN[1])\nquality = (str(IN[2]) if IN[2] else \"test\").strip().lower()\nsys.path.insert(0, os.path.join(repo, \"revit\"))\nimport revit_film\nimportlib.reload(revit_film)\nOUT = json.dumps(revit_film.run(os.path.join(repo, \"examples\", \"revit_film\"), shots, quality), indent=1)\n",
+      "Engine": "CPython3",
+      "EngineName": "CPython3",
+      "VariableInputPorts": true,
+      "NodeType": "PythonScriptNode",
+      "Id": "e0e2533bb203483cb3b24b48d86fee3e",
+      "Inputs": [
+        {
+          "Id": "f25875932d49498a8c43d4000d4d2a94",
+          "Name": "IN[0]",
+          "Description": "Input #0",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        },
+        {
+          "Id": "cea1a50de4fa484c9c2cb2557e3aba91",
+          "Name": "IN[1]",
+          "Description": "Input #1",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        },
+        {
+          "Id": "1003b6469deb43ca92154e1743fba3f8",
+          "Name": "IN[2]",
+          "Description": "Input #2",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Outputs": [
+        {
+          "Id": "59c3fa33025d4ca18e3379f82b84f2e7",
+          "Name": "OUT",
+          "Description": "Result of the python script",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Replication": "Disabled",
+      "Description": "Runs an embedded Python script."
+    },
+    {
+      "ConcreteType": "CoreNodeModels.Watch, CoreNodeModels",
+      "WatchWidth": 600.0,
+      "WatchHeight": 500.0,
+      "NodeType": "ExtensionNode",
+      "Id": "5b8bafd6d70f44f5bf68032d73d06467",
+      "Inputs": [
+        {
+          "Id": "79866568752c464183158def423441e0",
+          "Name": "",
+          "Description": "Node to show output from",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Outputs": [
+        {
+          "Id": "f033c80a84334169981269598fa0e4a3",
+          "Name": "",
+          "Description": "Node output",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Replication": "Disabled",
+      "Description": "Visualizes a node's output"
+    }
+  ],
+  "Connectors": [
+    {
+      "Start": "bcd96e39d5964e3db43206e155f3f142",
+      "End": "f25875932d49498a8c43d4000d4d2a94",
+      "Id": "742839143aee4e0a9f5b82192216bb6d",
+      "IsHidden": "False"
+    },
+    {
+      "Start": "6a4f4c79ea1b4e0d8710b2f3f1383760",
+      "End": "cea1a50de4fa484c9c2cb2557e3aba91",
+      "Id": "6dcccd0df3f4496e96fa433b3b0913d2",
+      "IsHidden": "False"
+    },
+    {
+      "Start": "b681d0cd3f9849fab6bf778c1780b92b",
+      "End": "1003b6469deb43ca92154e1743fba3f8",
+      "Id": "545ac3d87c0d4db7a2fa89b21c7daba6",
+      "IsHidden": "False"
+    },
+    {
+      "Start": "59c3fa33025d4ca18e3379f82b84f2e7",
+      "End": "79866568752c464183158def423441e0",
+      "Id": "0121fd3801404aecba8ecb35451ed0eb",
+      "IsHidden": "False"
+    }
+  ],
+  "Dependencies": [],
+  "NodeLibraryDependencies": [],
+  "Thumbnail": "",
+  "GraphDocumentationURL": null,
+  "ExtensionWorkspaceData": [],
+  "Author": "Gideon Wise",
+  "Linting": {
+    "activeLinter": "None",
+    "activeLinterId": "7b75fb44-43fd-4631-a878-29f4d5d8399a",
+    "warningCount": 0,
+    "errorCount": 0
+  },
+  "Bindings": [],
+  "View": {
+    "Dynamo": {
+      "ScaleFactor": 1.0,
+      "HasRunWithoutCrash": false,
+      "IsVisibleInDynamoLibrary": true,
+      "Version": "3.0.0.0",
+      "RunType": "Manual",
+      "RunPeriod": "1000"
+    },
+    "Camera": {
+      "Name": "_Background Preview",
+      "EyeX": -17.0,
+      "EyeY": 24.0,
+      "EyeZ": 50.0,
+      "LookX": 12.0,
+      "LookY": -13.0,
+      "LookZ": -58.0,
+      "UpX": 0.0,
+      "UpY": 1.0,
+      "UpZ": 0.0
+    },
+    "ConnectorPins": [],
+    "NodeViews": [
+      {
+        "Id": "b48165a0bfb143b6bef3d423078b91c8",
+        "Name": "Repo folder",
+        "IsSetAsInput": true,
+        "IsSetAsOutput": false,
+        "Excluded": false,
+        "ShowGeometry": true,
+        "X": 0.0,
+        "Y": -200.0
+      },
+      {
+        "Id": "014821abd8c04987aec000e975c92771",
+        "Name": "Shots",
+        "IsSetAsInput": true,
+        "IsSetAsOutput": false,
+        "Excluded": false,
+        "ShowGeometry": true,
+        "X": 0.0,
+        "Y": 0.0
+      },
+      {
+        "Id": "c448d154d2164779a51156250276c210",
+        "Name": "Quality (test, full)",
+        "IsSetAsInput": true,
+        "IsSetAsOutput": false,
+        "Excluded": false,
+        "ShowGeometry": true,
+        "X": 0.0,
+        "Y": 200.0
+      },
+      {
+        "Id": "e0e2533bb203483cb3b24b48d86fee3e",
+        "Name": "Film the towers in Revit",
+        "IsSetAsInput": false,
+        "IsSetAsOutput": true,
+        "Excluded": false,
+        "ShowGeometry": true,
+        "X": 450.0,
+        "Y": 0.0
+      },
+      {
+        "Id": "5b8bafd6d70f44f5bf68032d73d06467",
+        "Name": "Report",
+        "IsSetAsInput": false,
+        "IsSetAsOutput": false,
+        "Excluded": false,
+        "ShowGeometry": true,
+        "X": 800.0,
+        "Y": 0.0
+      }
+    ],
+    "Annotations": [],
+    "X": 100.0,
+    "Y": 300.0,
+    "Zoom": 0.8
+  }
+}
