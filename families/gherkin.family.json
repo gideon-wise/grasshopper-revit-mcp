@@ -1,0 +1,104 @@
+{
+  "family": "diagrid-tower",
+  "name": "Diagrid tower family, after Foster + Partners and Arup's 30 St Mary Axe",
+  "level_of_detail": "massing: floor plates with lightwells, the outer profile with its dome, and the diagrid as centre-lines piped to a nominal size. No core, structure sizes, glazing or base",
+  "units": "Meters",
+  "invariants_note": "A round tower that swells to its widest a little below mid-height and closes in a dome. Each floor is a circle cut by triangular lightwells that spiral by a few degrees per floor. The skin is a diagrid of diagonals meeting at node rings every few storeys, alternate rings offset by half a bay. Those four together are what read as this building.",
+  "sources": {
+    "nsc": "New Steel Construction, 'New building for Swiss Re' (Arup, Skanska): www.newsteelconstruction.com/wp/new-building-for-swiss-re/",
+    "ctbuh": "CTBUH Skyscraper Center, 30 St Mary Axe: www.skyscrapercenter.com/building/wd/2369",
+    "mele": "Mele et al. 2014, Struct. Design Tall Spec. Build., as quoted in aeworldmap.com/wp-content/uploads/2010/08/diagridseminar.pdf",
+    "wa": "WikiArquitectura, 30 St Mary Axe: en.wikiarquitectura.com/building/30-st-mary-axe-the-gherkin/",
+    "coroflot": "Student case study (low confidence): s3images.coroflot.com/user_files/individual_files/349929_YyNd9kjtpfHSb58xFtaCsDJ3S.pdf"
+  },
+  "parameters": {
+    "floors": {
+      "value": 41, "basis": "measured", "role": "invariant", "integer": true, "range": [20, 60],
+      "source": "nsc and ctbuh: 40 floors above ground, modelled as plates at levels 0 to 40"
+    },
+    "floor_to_floor": {
+      "value": 4.15, "unit": "m", "basis": "measured", "role": "invariant", "range": [3.5, 5.0], "decimals": 2,
+      "source": "nsc: office floor to floor 4.15 m"
+    },
+    "ground_storey": {
+      "value": 5.25, "unit": "m", "basis": "inferred", "role": "invariant", "range": [4.0, 8.0], "decimals": 2,
+      "source": "nsc: top occupied floor 167.1 m; 167.1 - 39 x 4.15 = 5.25 m for the ground storey. A secondary source gives 7 m for the entrance storey, which would not reach 167.1 m with 4.15 m above it"
+    },
+    "r_base": {
+      "value": 24.5, "unit": "m", "basis": "inferred", "role": "invariant", "range": [20.0, 28.0], "decimals": 2,
+      "source": "mele and wa: base diameter 49 m (secondary sources)"
+    },
+    "r_max": {
+      "value": 28.075, "unit": "m", "basis": "measured", "role": "knob", "range": [24.0, 34.0], "band": [26.0, 31.0], "step": 0.25, "decimals": 3,
+      "source": "nsc: largest floor external diameter 56.15 m at level 17"
+    },
+    "z_max_frac": {
+      "value": 0.4288, "basis": "measured", "role": "knob", "range": [0.2, 0.8], "band": [0.35, 0.5], "step": 0.01, "decimals": 4,
+      "source": "nsc: widest at level 17; level 17 sits at 5.25 + 16 x 4.15 = 71.65 m of 167.1 m = 0.4288"
+    },
+    "r_top": {
+      "value": 13.25, "unit": "m", "basis": "inferred", "role": "invariant", "range": [10.0, 18.0], "decimals": 2,
+      "source": "wa: top floor diameter 26.5 m (secondary)"
+    },
+    "q_below": {
+      "value": 2.0, "basis": "assumed", "role": "knob", "range": [1.0, 4.0], "band": [1.6, 2.6], "step": 0.1, "decimals": 1,
+      "note": "Shape of the profile below the widest floor. 2 is close to the single circular arc (R about 412 m) fitted to the published diameters. No published profile radius"
+    },
+    "q_above": {
+      "value": 1.38, "basis": "inferred", "role": "invariant", "range": [1.0, 3.0], "decimals": 2,
+      "source": "fitted so the diameter at level 38 is 30 m (mele), between the widest floor and the 26.5 m top floor"
+    },
+    "apex": {
+      "value": 179.8, "unit": "m", "basis": "measured", "role": "invariant", "range": [150.0, 200.0], "decimals": 1,
+      "source": "nsc and ctbuh: height to top of dome 179.8 m"
+    },
+    "lens_radius": {
+      "value": 1.2, "unit": "m", "basis": "assumed", "role": "invariant", "range": [0.5, 3.0], "decimals": 1,
+      "note": "Apex lens about 2.4 m across in one student source (low confidence)"
+    },
+    "lightwells": {
+      "value": 6, "basis": "measured", "role": "knob", "integer": true, "range": [3, 9], "band": [5, 7],
+      "source": "nsc and arup: six spiralling lightwells between six office spokes"
+    },
+    "twist_per_floor": {
+      "value": -5.0, "unit": "deg", "basis": "measured", "role": "knob", "range": [-10.0, 10.0], "band": [-7.0, -3.0], "step": 0.5, "decimals": 1,
+      "source": "nsc: each floor's lightwells offset by 5 degrees. Clockwise from coroflot (low confidence), check against aerial photos at the overlay gate"
+    },
+    "lightwell_width_deg": {
+      "value": 20.0, "unit": "deg", "basis": "assumed", "role": "knob", "range": [8.0, 40.0], "band": [15.0, 25.0], "step": 1, "decimals": 0,
+      "note": "Angle of each lightwell at the glass. Not published"
+    },
+    "lightwell_depth": {
+      "value": 9.5, "unit": "m", "basis": "assumed", "role": "knob", "range": [4.0, 12.0], "band": [8.0, 11.0], "step": 0.5, "decimals": 1,
+      "note": "Depth from the glass. Not published; nsc says all office space is within 8.5 m of a lightwell and at most 14 m from core to glass"
+    },
+    "nodes": {
+      "value": 18, "basis": "inferred", "role": "knob", "integer": true, "range": [10, 30], "band": [14, 22], "step": 2,
+      "source": "wa: 18 pieces per ring; 18 nodes = 20 degree bays, half-bay offset 10 degrees = 2 storeys x 5 degrees, consistent with the twist"
+    },
+    "node_storeys": {
+      "value": 2, "basis": "measured", "role": "invariant", "integer": true, "range": [1, 4],
+      "source": "nsc: columns meet at two-storey intervals, a hoop at each node level"
+    },
+    "slab_thickness": {
+      "value": 0.3, "unit": "m", "basis": "assumed", "role": "invariant", "range": [0.15, 0.6], "decimals": 2,
+      "note": "Massing slab thickness for display and Revit floors"
+    },
+    "member_radius": {
+      "value": 0.25, "unit": "m", "basis": "assumed", "role": "invariant", "range": [0.1, 0.5], "decimals": 2,
+      "note": "Display size for the diagrid. nsc gives tubes from 508 mm (base) down to 273 mm diameter (levels 36 to 38)"
+    }
+  },
+  "asserts": [
+    {"metric": "floor_count", "equals": 41},
+    {"metric": "top_level_z", "approx": 167.1, "rel_tol": 0.005, "note": "top occupied floor, nsc"},
+    {"metric": "widest_diameter", "approx": 56.15, "rel_tol": 0.005, "note": "nsc, level 17"},
+    {"metric": "widest_level", "equals": 17},
+    {"metric": "top_rotation_deg", "approx": -200, "rel_tol": 0.01, "note": "40 floors x 5 degrees, clockwise"},
+    {"metric": "gh_errors", "equals": 0},
+    {"metric": "plates_closed_planar", "equals": 41},
+    {"metric": "area_match_oracle", "between": [0.999, 1.001], "note": "Grasshopper plate areas / pure-Python areas, worst case"},
+    {"metric": "diagrid_members", "equals": 720, "note": "21 node rings, 18 nodes, 2 diagonals per node per band"}
+  ],
+  "gates": ["rules", "overlay", "variants", "revit"]
+}

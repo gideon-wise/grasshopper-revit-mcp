@@ -1,0 +1,63 @@
+{
+  "family": "twisting-tower",
+  "name": "Twisting tower family, after Gensler's Shanghai Tower",
+  "level_of_detail": "massing: outer facade plates and floor levels only. No inner cylinders, notch, structure or podium",
+  "units": "Meters",
+  "invariants_note": "A rounded equilateral triangle made of two tangent families of arcs, rotating linearly and counter-clockwise with height, shrinking on an exponential curve. Every floor plate keeps the same shape. These are what make it read as this tower.",
+  "sources": {
+    "gensler2010": "Gensler, 'Shanghai Tower Facade Design Process', ICBEST 2010: www.gensler.com/uploads/document/242/file/Shanghai_Tower_Facade_Design_Process_11_10_2011.pdf",
+    "ctbuh": "CTBUH Skyscraper Center, Shanghai Tower: www.skyscrapercenter.com/building/shanghai-tower/56"
+  },
+  "parameters": {
+    "floors": {
+      "value": 128, "basis": "measured", "role": "invariant", "integer": true, "range": [60, 140],
+      "source": "ctbuh: 128 floors above ground (Gensler counts 120 plus 4 plant floors; counts differ by how plant floors are counted)"
+    },
+    "floor_to_floor": {
+      "value": 4.594, "unit": "m", "basis": "inferred", "role": "invariant", "range": [4.0, 5.0], "decimals": 3,
+      "source": "ctbuh: highest occupied floor 583.4 m; 583.4 / 127 intervals = 4.594 m average. gensler2010 gives 4.5 to 4.3 m for typical floors, so lobbies and plant floors are taller"
+    },
+    "twist_deg": {
+      "value": 120, "unit": "deg", "basis": "measured", "role": "knob", "range": [0, 240], "band": [90, 180], "step": 5,
+      "source": "gensler2010: about 120 degrees, a simple linear rotation from base to top. Wind tunnel tests covered 90 to 210 degrees"
+    },
+    "top_scale": {
+      "value": 0.45, "basis": "inferred", "role": "knob", "range": [0.15, 1.0], "band": [0.35, 0.6], "step": 0.01, "decimals": 2,
+      "source": "gensler2010: 'a reduction of about 55% overall' on a basic exponential curve, read as top plan = 45% of base. Tested reductions: 25, 40, 55, 70, 85%"
+    },
+    "taper_k": {
+      "value": 1.0, "basis": "assumed", "role": "knob", "range": [-3.0, 3.0], "band": [0.0, 2.0], "step": 0.1, "decimals": 1,
+      "note": "Curvature of the exponential taper. gensler2010 says exponential but gives no constant. 0 = straight taper. Check against an elevation photo at the overlay gate"
+    },
+    "apothem": {
+      "value": 32.0, "unit": "m", "basis": "assumed", "role": "knob", "range": [20.0, 45.0], "band": [29.0, 35.0], "step": 0.5, "decimals": 1,
+      "note": "Distance from plan centre to the middle of a side at the base. No source gives the base size. 32 m gives about 83 m from corner tip to opposite side. Measure from a site plan or satellite image at the rules gate"
+    },
+    "bulge": {
+      "value": 110.0, "unit": "m", "basis": "assumed", "role": "knob", "range": [40.0, 400.0], "band": [80.0, 160.0], "step": 5, "decimals": 0,
+      "note": "Radius of the large side arcs. gensler2010 describes the plan as two tangential curves at 60 degrees driven by this radius, but gives no number"
+    },
+    "corner": {
+      "value": 8.0, "unit": "m", "basis": "assumed", "role": "knob", "range": [2.0, 20.0], "band": [6.0, 12.0], "step": 0.5, "decimals": 1,
+      "note": "Radius of the rounded corners at the base. Not published"
+    },
+    "twist_direction": {
+      "value": "ccw", "basis": "inferred", "role": "invariant",
+      "source": "photos: the corners spiral counter-clockwise going up, seen from above (check at the overlay gate)"
+    },
+    "slab_thickness": {
+      "value": 0.3, "unit": "m", "basis": "assumed", "role": "invariant", "range": [0.15, 0.6],
+      "note": "Massing slab thickness for display and Revit floors"
+    }
+  },
+  "asserts": [
+    {"metric": "floor_count", "equals": 128},
+    {"metric": "top_level_z", "approx": 583.4, "rel_tol": 0.01, "note": "highest occupied floor, ctbuh"},
+    {"metric": "top_rotation_deg", "approx": 120, "rel_tol": 0.01},
+    {"metric": "top_scale", "approx": 0.45, "rel_tol": 0.02},
+    {"metric": "gh_errors", "equals": 0},
+    {"metric": "plates_closed_planar", "equals": 128},
+    {"metric": "area_match_oracle", "between": [0.999, 1.001], "note": "Grasshopper plate areas / pure-Python areas, worst case"}
+  ],
+  "gates": ["rules", "overlay", "variants", "revit"]
+}

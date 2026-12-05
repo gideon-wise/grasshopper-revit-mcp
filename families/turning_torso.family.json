@@ -1,0 +1,93 @@
+{
+  "family": "segmented-twist-tower",
+  "name": "Segmented twisting tower family, after Santiago Calatrava's Turning Torso",
+  "level_of_detail": "massing: housing floor plates, the recessed conical slab level of each cube, the cube skins, the core and the spine as centre-lines piped to a nominal size. No balconies, windows, foundations or podium",
+  "units": "Meters",
+  "invariants_note": "Nine stacked cubes, each a square around a round core with a triangular point on one side, the cubes separated by recessed slab levels. The whole stack turns a quarter turn from base to top, floor by floor, and a steel spine follows the points up the outside, braced to every cube. One core, one spine, a square-plus-triangle plan and readable gaps are what make it this building.",
+  "sources": {
+    "calatrava": "Santiago Calatrava, Turning Torso: calatrava.com/projects/turning-torso-malmoe.html",
+    "hsb": "HSB Malmo, facts about Turning Torso: www.hsb.se/malmo/om-boende/hyreslagenhet/turning-torso---malmos-landmarke/nagra-fakta-om-turning-torso/",
+    "ctbuh": "CTBUH Skyscraper Center, Turning Torso: www.skyscrapercenter.com/building/wd/1979",
+    "ncc": "NCC, Turning Torso: ncc.com/our-projects/turning-torso",
+    "dergipark": "Structural case study paper: dergipark.org.tr/tr/download/article-file/186207",
+    "wikipedia": "en.wikipedia.org/wiki/Turning_Torso"
+  },
+  "parameters": {
+    "cubes": {
+      "value": 9, "basis": "measured", "role": "knob", "integer": true, "range": [5, 13], "band": [8, 10],
+      "source": "calatrava and hsb: nine cubes (Calatrava's original sculpture had seven)"
+    },
+    "levels_per_cube": {
+      "value": 6, "basis": "measured", "role": "invariant", "integer": true, "range": [3, 9],
+      "source": "calatrava: each unit has five flat slabs and one cantilevered conical slab; hsb: counting the intermediate floors, 54 in total"
+    },
+    "floor_to_floor": {
+      "value": 3.37, "unit": "m", "basis": "inferred", "role": "invariant", "range": [3.0, 3.8], "decimals": 2,
+      "source": "ctbuh: top occupied floor 178.8 m; 178.8 / 53 level intervals = 3.37 m"
+    },
+    "crown": {
+      "value": 11.4, "unit": "m", "basis": "inferred", "role": "invariant", "range": [5.0, 15.0], "decimals": 1,
+      "source": "ctbuh and calatrava: 190 m total; 190 - 53 x 3.37 = 11.4 m from the top level to the top of the core and spine"
+    },
+    "twist_total": {
+      "value": -90.0, "unit": "deg", "basis": "measured", "role": "knob", "range": [-180.0, 180.0], "band": [-120.0, -70.0], "step": 5, "decimals": 0,
+      "source": "hsb, wikipedia: the top turns 90 degrees from the ground floor, about 1.6 degrees per floor, clockwise (viewpoint not stated: check against an aerial photo at the overlay gate)"
+    },
+    "side": {
+      "value": 18.0, "unit": "m", "basis": "inferred", "role": "knob", "range": [14.0, 24.0], "band": [18.0, 20.5], "step": 0.5, "decimals": 1,
+      "source": "dergipark: three 17 m slightly curved perimeter walls; ncc and hsb: about 400 m2 per floor. Band starts at 18 m: below about 17.6 m the 15.6 m core (10.6 m + 2 x 2.5 m walls) leaves less than 1 m to the facade (the live sweep caught this at 17 m)"
+    },
+    "apex": {
+      "value": 10.0, "unit": "m", "basis": "inferred", "role": "knob", "range": [5.0, 15.0], "band": [8.0, 12.0], "step": 0.5, "decimals": 1,
+      "source": "dergipark: front floors span up to 10 m from the core; read as the point's length beyond the square"
+    },
+    "bulge": {
+      "value": 0.5, "unit": "m", "basis": "assumed", "role": "knob", "range": [0.0, 2.0], "band": [0.3, 1.0], "step": 0.1, "decimals": 1,
+      "note": "Sagitta of the slightly curved walls. Not published"
+    },
+    "gap_recess": {
+      "value": 1.5, "unit": "m", "basis": "assumed", "role": "knob", "range": [0.0, 4.0], "band": [0.5, 2.5], "step": 0.25, "decimals": 2,
+      "note": "How far the conical slab level sits in from the cube faces. Not published"
+    },
+    "core_inner": {
+      "value": 10.6, "unit": "m", "basis": "measured", "role": "invariant", "range": [8.0, 14.0], "decimals": 1,
+      "source": "calatrava, hsb: circular concrete core, inner diameter 10.6 m"
+    },
+    "wall_base": {
+      "value": 2.5, "unit": "m", "basis": "measured", "role": "invariant", "range": [0.3, 3.0], "decimals": 2,
+      "source": "calatrava: core wall 2.5 m at the base (PERI says 2 m)"
+    },
+    "wall_top": {
+      "value": 0.4, "unit": "m", "basis": "measured", "role": "invariant", "range": [0.2, 1.0], "decimals": 2,
+      "source": "calatrava: core wall 0.4 m at the top. Linear taper assumed"
+    },
+    "spine_offset": {
+      "value": 3.0, "unit": "m", "basis": "assumed", "role": "knob", "range": [1.0, 6.0], "band": [2.0, 5.0], "step": 0.5, "decimals": 1,
+      "note": "Distance from the point of the plan to the spine. Not published"
+    },
+    "slab_thickness": {
+      "value": 0.27, "unit": "m", "basis": "measured", "role": "invariant", "range": [0.15, 0.6], "decimals": 2,
+      "source": "calatrava: flat slabs 27 cm"
+    },
+    "gap_slab_thickness": {
+      "value": 0.9, "unit": "m", "basis": "measured", "role": "invariant", "range": [0.3, 1.5], "decimals": 2,
+      "source": "calatrava: conical slab up to 90 cm (40 cm at the edge); modelled flat at 90 cm"
+    },
+    "member_radius": {
+      "value": 0.35, "unit": "m", "basis": "assumed", "role": "invariant", "range": [0.1, 1.0], "decimals": 2,
+      "note": "Display size for spine members"
+    }
+  },
+  "asserts": [
+    {"metric": "levels", "equals": 54, "note": "hsb: 54 floors counting the intermediate ones"},
+    {"metric": "floor_count", "equals": 45, "note": "9 cubes x 5 housing floors"},
+    {"metric": "plates_closed_planar", "equals": 45},
+    {"metric": "top_level_z", "approx": 178.8, "rel_tol": 0.005, "note": "ctbuh top occupied floor"},
+    {"metric": "top_rotation_deg", "approx": -88.3, "rel_tol": 0.01, "note": "measured across housing floors 1 to 53: 90 x 52 / 53 degrees"},
+    {"metric": "base_area", "between": [400, 560], "note": "about 400 m2 per floor (ncc, hsb), gross plate a little larger"},
+    {"metric": "gh_errors", "equals": 0},
+    {"metric": "area_match_oracle", "between": [0.999, 1.001]},
+    {"metric": "spine_members", "equals": 90, "note": "53 spine segments + 1 to the crown + 9 cubes x 4 braces"}
+  ],
+  "gates": ["rules", "overlay", "variants", "revit"]
+}
